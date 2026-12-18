@@ -1,0 +1,3088 @@
+{
+  "alignmentData": [
+    {
+      "word": "[Intro - ",
+      "success": true,
+      "start_s": 3.1117,
+      "end_s": 3.14284,
+      "p_align": 0.99
+    },
+    {
+      "word": "Bright ",
+      "success": true,
+      "start_s": 3.14673,
+      "end_s": 3.17008,
+      "p_align": 0.99
+    },
+    {
+      "word": "Atmosphere, ",
+      "success": true,
+      "start_s": 3.17398,
+      "end_s": 3.21679,
+      "p_align": 0.99
+    },
+    {
+      "word": "Synth ",
+      "success": true,
+      "start_s": 3.22068,
+      "end_s": 3.24014,
+      "p_align": 0.99
+    },
+    {
+      "word": "Pad]\n(",
+      "success": true,
+      "start_s": 3.24403,
+      "end_s": 3.26349,
+      "p_align": 0.99
+    },
+    {
+      "word": "Oh-oh-oh) ",
+      "success": true,
+      "start_s": 3.26738,
+      "end_s": 10.46809,
+      "p_align": 0.99
+    },
+    {
+      "word": "Yeah!\n\n",
+      "success": true,
+      "start_s": 10.56383,
+      "end_s": 16.05111,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Verse 1 - Optimistic, Piano Chords]\nSunrise ",
+      "success": true,
+      "start_s": 16.05805,
+      "end_s": 16.35638,
+      "p_align": 0.99
+    },
+    {
+      "word": "paints ",
+      "success": true,
+      "start_s": 16.37234,
+      "end_s": 16.75532,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 16.83511,
+      "end_s": 16.99468,
+      "p_align": 0.99
+    },
+    {
+      "word": "window ",
+      "success": true,
+      "start_s": 17.08777,
+      "end_s": 17.87234,
+      "p_align": 0.99
+    },
+    {
+      "word": "pane, ",
+      "success": true,
+      "start_s": 17.95213,
+      "end_s": 18.94947,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 19.06915,
+      "end_s": 19.06915,
+      "p_align": 0.99
+    },
+    {
+      "word": "brand ",
+      "success": true,
+      "start_s": 19.16489,
+      "end_s": 19.54787,
+      "p_align": 0.99
+    },
+    {
+      "word": "new ",
+      "success": true,
+      "start_s": 19.62766,
+      "end_s": 19.78723,
+      "p_align": 0.99
+    },
+    {
+      "word": "day ",
+      "success": true,
+      "start_s": 19.89362,
+      "end_s": 20.74468,
+      "p_align": 0.99
+    },
+    {
+      "word": "begins\n",
+      "success": true,
+      "start_s": 20.83777,
+      "end_s": 23.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "Washing ",
+      "success": true,
+      "start_s": 23.37766,
+      "end_s": 23.85638,
+      "p_align": 0.99
+    },
+    {
+      "word": "out ",
+      "success": true,
+      "start_s": 23.96277,
+      "end_s": 24.25532,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 24.3617,
+      "end_s": 24.57447,
+      "p_align": 0.99
+    },
+    {
+      "word": "tired ",
+      "success": true,
+      "start_s": 24.67021,
+      "end_s": 25.29255,
+      "p_align": 0.99
+    },
+    {
+      "word": "rain, ",
+      "success": true,
+      "start_s": 25.39229,
+      "end_s": 26.85838,
+      "p_align": 0.99
+    },
+    {
+      "word": "letting ",
+      "success": true,
+      "start_s": 26.90824,
+      "end_s": 27.20745,
+      "p_align": 0.99
+    },
+    {
+      "word": "all ",
+      "success": true,
+      "start_s": 27.28723,
+      "end_s": 27.44681,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 27.5266,
+      "end_s": 27.68617,
+      "p_align": 0.99
+    },
+    {
+      "word": "light ",
+      "success": true,
+      "start_s": 27.78191,
+      "end_s": 28.16489,
+      "p_align": 0.99
+    },
+    {
+      "word": "flood ",
+      "success": true,
+      "start_s": 28.22872,
+      "end_s": 28.48404,
+      "p_align": 0.99
+    },
+    {
+      "word": "in\n",
+      "success": true,
+      "start_s": 28.60372,
+      "end_s": 30.95745,
+      "p_align": 0.99
+    },
+    {
+      "word": "Got ",
+      "success": true,
+      "start_s": 31.03723,
+      "end_s": 31.19681,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 31.35638,
+      "end_s": 31.51596,
+      "p_align": 0.99
+    },
+    {
+      "word": "feeling ",
+      "success": true,
+      "start_s": 31.60714,
+      "end_s": 32.23404,
+      "p_align": 0.99
+    },
+    {
+      "word": "deep ",
+      "success": true,
+      "start_s": 32.33378,
+      "end_s": 33.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "inside, ",
+      "success": true,
+      "start_s": 33.125,
+      "end_s": 34.50798,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 34.62766,
+      "end_s": 34.62766,
+      "p_align": 0.99
+    },
+    {
+      "word": "spark ",
+      "success": true,
+      "start_s": 34.69149,
+      "end_s": 34.94681,
+      "p_align": 0.99
+    },
+    {
+      "word": "that ",
+      "success": true,
+      "start_s": 35.00665,
+      "end_s": 35.18617,
+      "p_align": 0.99
+    },
+    {
+      "word": "starts ",
+      "success": true,
+      "start_s": 35.26596,
+      "end_s": 35.66489,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 35.78457,
+      "end_s": 35.90426,
+      "p_align": 0.99
+    },
+    {
+      "word": "glow\n",
+      "success": true,
+      "start_s": 36.00399,
+      "end_s": 38.45745,
+      "p_align": 0.99
+    },
+    {
+      "word": "Nothing ",
+      "success": true,
+      "start_s": 38.53723,
+      "end_s": 39.01596,
+      "p_align": 0.99
+    },
+    {
+      "word": "left ",
+      "success": true,
+      "start_s": 39.11569,
+      "end_s": 39.41489,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 39.49468,
+      "end_s": 39.65426,
+      "p_align": 0.99
+    },
+    {
+      "word": "me ",
+      "success": true,
+      "start_s": 39.77394,
+      "end_s": 40.13298,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 40.25266,
+      "end_s": 40.53191,
+      "p_align": 0.99
+    },
+    {
+      "word": "hide, ",
+      "success": true,
+      "start_s": 40.63165,
+      "end_s": 41.66223,
+      "p_align": 0.99
+    },
+    {
+      "word": "ready ",
+      "success": true,
+      "start_s": 41.75532,
+      "end_s": 42.20745,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 42.31383,
+      "end_s": 42.5266,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 42.57979,
+      "end_s": 42.68617,
+      "p_align": 0.99
+    },
+    {
+      "word": "path ",
+      "success": true,
+      "start_s": 42.76596,
+      "end_s": 43.00532,
+      "p_align": 0.99
+    },
+    {
+      "word": "I ",
+      "success": true,
+      "start_s": 43.16489,
+      "end_s": 43.40426,
+      "p_align": 0.99
+    },
+    {
+      "word": "know\n\n",
+      "success": true,
+      "start_s": 43.50399,
+      "end_s": 44.60891,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Chorus - Energetic, Driving Drums, Electric Guitar]\nChasing ",
+      "success": true,
+      "start_s": 44.61676,
+      "end_s": 45.07979,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 45.15957,
+      "end_s": 45.31915,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun, ",
+      "success": true,
+      "start_s": 45.42553,
+      "end_s": 46.0871,
+      "p_align": 0.99
+    },
+    {
+      "word": "leaving ",
+      "success": true,
+      "start_s": 46.13697,
+      "end_s": 46.43617,
+      "p_align": 0.99
+    },
+    {
+      "word": "shadows ",
+      "success": true,
+      "start_s": 46.52736,
+      "end_s": 47.23404,
+      "p_align": 0.99
+    },
+    {
+      "word": "behind\n",
+      "success": true,
+      "start_s": 47.32713,
+      "end_s": 48.1117,
+      "p_align": 0.99
+    },
+    {
+      "word": "Every ",
+      "success": true,
+      "start_s": 48.15957,
+      "end_s": 48.35106,
+      "p_align": 0.99
+    },
+    {
+      "word": "moment's ",
+      "success": true,
+      "start_s": 48.40426,
+      "end_s": 48.94947,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 49.06915,
+      "end_s": 49.06915,
+      "p_align": 0.99
+    },
+    {
+      "word": "gift, ",
+      "success": true,
+      "start_s": 49.16888,
+      "end_s": 50.10638,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 50.18617,
+      "end_s": 50.18617,
+      "p_align": 0.99
+    },
+    {
+      "word": "treasure ",
+      "success": true,
+      "start_s": 50.25598,
+      "end_s": 50.74468,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 50.82447,
+      "end_s": 50.90426,
+      "p_align": 0.99
+    },
+    {
+      "word": "find\n",
+      "success": true,
+      "start_s": 51.00399,
+      "end_s": 52.42021,
+      "p_align": 0.99
+    },
+    {
+      "word": "With ",
+      "success": true,
+      "start_s": 52.48005,
+      "end_s": 52.65957,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 52.81915,
+      "end_s": 52.81915,
+      "p_align": 0.99
+    },
+    {
+      "word": "heart ",
+      "success": true,
+      "start_s": 52.91489,
+      "end_s": 53.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "full ",
+      "success": true,
+      "start_s": 53.33777,
+      "end_s": 53.45745,
+      "p_align": 0.99
+    },
+    {
+      "word": "of ",
+      "success": true,
+      "start_s": 53.53723,
+      "end_s": 53.61702,
+      "p_align": 0.99
+    },
+    {
+      "word": "hope ",
+      "success": true,
+      "start_s": 53.69681,
+      "end_s": 53.93617,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 54.04255,
+      "end_s": 54.57447,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 54.73404,
+      "end_s": 54.73404,
+      "p_align": 0.99
+    },
+    {
+      "word": "spirit ",
+      "success": true,
+      "start_s": 54.82713,
+      "end_s": 55.45213,
+      "p_align": 0.99
+    },
+    {
+      "word": "so ",
+      "success": true,
+      "start_s": 55.57181,
+      "end_s": 56.56915,
+      "p_align": 0.99
+    },
+    {
+      "word": "free\n",
+      "success": true,
+      "start_s": 56.66888,
+      "end_s": 59.20213,
+      "p_align": 0.99
+    },
+    {
+      "word": "Yeah, ",
+      "success": true,
+      "start_s": 59.26197,
+      "end_s": 59.48138,
+      "p_align": 0.99
+    },
+    {
+      "word": "I'm ",
+      "success": true,
+      "start_s": 59.52128,
+      "end_s": 59.76064,
+      "p_align": 0.99
+    },
+    {
+      "word": "chasing ",
+      "success": true,
+      "start_s": 59.82903,
+      "end_s": 60.23936,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 60.31915,
+      "end_s": 60.47872,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun, ",
+      "success": true,
+      "start_s": 60.58511,
+      "end_s": 63.07979,
+      "p_align": 0.99
+    },
+    {
+      "word": "come ",
+      "success": true,
+      "start_s": 63.12766,
+      "end_s": 63.27128,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 63.35106,
+      "end_s": 63.51064,
+      "p_align": 0.99
+    },
+    {
+      "word": "chase ",
+      "success": true,
+      "start_s": 63.55851,
+      "end_s": 63.75,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 63.86968,
+      "end_s": 63.98936,
+      "p_align": 0.99
+    },
+    {
+      "word": "with ",
+      "success": true,
+      "start_s": 64.06915,
+      "end_s": 64.30851,
+      "p_align": 0.99
+    },
+    {
+      "word": "me!\n\n",
+      "success": true,
+      "start_s": 64.42819,
+      "end_s": 68.71522,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Verse 2 - Smooth Vocals, Light Percussion]\nLittle ",
+      "success": true,
+      "start_s": 68.72443,
+      "end_s": 69.17553,
+      "p_align": 0.99
+    },
+    {
+      "word": "worries ",
+      "success": true,
+      "start_s": 69.26672,
+      "end_s": 69.9734,
+      "p_align": 0.99
+    },
+    {
+      "word": "fade ",
+      "success": true,
+      "start_s": 70.07314,
+      "end_s": 70.77128,
+      "p_align": 0.99
+    },
+    {
+      "word": "away, ",
+      "success": true,
+      "start_s": 70.87101,
+      "end_s": 71.79255,
+      "p_align": 0.99
+    },
+    {
+      "word": "like ",
+      "success": true,
+      "start_s": 71.85638,
+      "end_s": 72.04787,
+      "p_align": 0.99
+    },
+    {
+      "word": "clouds ",
+      "success": true,
+      "start_s": 72.14096,
+      "end_s": 72.76596,
+      "p_align": 0.99
+    },
+    {
+      "word": "across ",
+      "success": true,
+      "start_s": 72.85904,
+      "end_s": 73.40426,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 73.48404,
+      "end_s": 73.64362,
+      "p_align": 0.99
+    },
+    {
+      "word": "blue\n",
+      "success": true,
+      "start_s": 73.74335,
+      "end_s": 76.51596,
+      "p_align": 0.99
+    },
+    {
+      "word": "Every ",
+      "success": true,
+      "start_s": 76.56383,
+      "end_s": 76.75532,
+      "p_align": 0.99
+    },
+    {
+      "word": "breath ",
+      "success": true,
+      "start_s": 76.83511,
+      "end_s": 77.23404,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 77.39362,
+      "end_s": 77.4734,
+      "p_align": 0.99
+    },
+    {
+      "word": "brand ",
+      "success": true,
+      "start_s": 77.55319,
+      "end_s": 77.87234,
+      "p_align": 0.99
+    },
+    {
+      "word": "new ",
+      "success": true,
+      "start_s": 77.97872,
+      "end_s": 78.35106,
+      "p_align": 0.99
+    },
+    {
+      "word": "day, ",
+      "success": true,
+      "start_s": 78.45745,
+      "end_s": 79.42819,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 79.54787,
+      "end_s": 79.54787,
+      "p_align": 0.99
+    },
+    {
+      "word": "chance ",
+      "success": true,
+      "start_s": 79.62766,
+      "end_s": 80.0266,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 80.14628,
+      "end_s": 80.26596,
+      "p_align": 0.99
+    },
+    {
+      "word": "start ",
+      "success": true,
+      "start_s": 80.3617,
+      "end_s": 80.82447,
+      "p_align": 0.99
+    },
+    {
+      "word": "anew\n",
+      "success": true,
+      "start_s": 80.90426,
+      "end_s": 81.30319,
+      "p_align": 0.99
+    },
+    {
+      "word": "Hear ",
+      "success": true,
+      "start_s": 81.34309,
+      "end_s": 81.46277,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 81.51596,
+      "end_s": 81.62234,
+      "p_align": 0.99
+    },
+    {
+      "word": "rhythm, ",
+      "success": true,
+      "start_s": 81.71543,
+      "end_s": 83.8883,
+      "p_align": 0.99
+    },
+    {
+      "word": "feel ",
+      "success": true,
+      "start_s": 83.92021,
+      "end_s": 84.01596,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 84.06915,
+      "end_s": 84.17553,
+      "p_align": 0.99
+    },
+    {
+      "word": "beat, ",
+      "success": true,
+      "start_s": 84.27527,
+      "end_s": 87.71277,
+      "p_align": 0.99
+    },
+    {
+      "word": "guiding ",
+      "success": true,
+      "start_s": 87.81915,
+      "end_s": 88.56383,
+      "p_align": 0.99
+    },
+    {
+      "word": "every ",
+      "success": true,
+      "start_s": 88.6117,
+      "end_s": 88.80319,
+      "p_align": 0.99
+    },
+    {
+      "word": "step\n",
+      "success": true,
+      "start_s": 88.90293,
+      "end_s": 91.35638,
+      "p_align": 0.99
+    },
+    {
+      "word": "Life ",
+      "success": true,
+      "start_s": 91.41622,
+      "end_s": 91.59574,
+      "p_align": 0.99
+    },
+    {
+      "word": "is ",
+      "success": true,
+      "start_s": 91.71543,
+      "end_s": 92.31383,
+      "p_align": 0.99
+    },
+    {
+      "word": "always ",
+      "success": true,
+      "start_s": 92.36702,
+      "end_s": 92.63298,
+      "p_align": 0.99
+    },
+    {
+      "word": "bittersweet, ",
+      "success": true,
+      "start_s": 92.73936,
+      "end_s": 94.46809,
+      "p_align": 0.99
+    },
+    {
+      "word": "but ",
+      "success": true,
+      "start_s": 94.54787,
+      "end_s": 94.70745,
+      "p_align": 0.99
+    },
+    {
+      "word": "promises ",
+      "success": true,
+      "start_s": 94.79721,
+      "end_s": 95.90426,
+      "p_align": 0.99
+    },
+    {
+      "word": "are ",
+      "success": true,
+      "start_s": 96.01064,
+      "end_s": 96.38298,
+      "p_align": 0.99
+    },
+    {
+      "word": "kept\n\n",
+      "success": true,
+      "start_s": 96.48271,
+      "end_s": 97.50931,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Chorus - Powerful Vocals, Synth Lead, Bass Guitar]\nChasing ",
+      "success": true,
+      "start_s": 97.51862,
+      "end_s": 98.05851,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 98.1383,
+      "end_s": 98.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun, ",
+      "success": true,
+      "start_s": 98.40426,
+      "end_s": 98.99601,
+      "p_align": 0.99
+    },
+    {
+      "word": "leaving ",
+      "success": true,
+      "start_s": 99.05585,
+      "end_s": 99.41489,
+      "p_align": 0.99
+    },
+    {
+      "word": "shadows ",
+      "success": true,
+      "start_s": 99.50608,
+      "end_s": 100.13298,
+      "p_align": 0.99
+    },
+    {
+      "word": "behind\n",
+      "success": true,
+      "start_s": 100.22606,
+      "end_s": 101.09043,
+      "p_align": 0.99
+    },
+    {
+      "word": "Every ",
+      "success": true,
+      "start_s": 101.1383,
+      "end_s": 101.32979,
+      "p_align": 0.99
+    },
+    {
+      "word": "moment's ",
+      "success": true,
+      "start_s": 101.38298,
+      "end_s": 101.80851,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 101.96809,
+      "end_s": 102.04787,
+      "p_align": 0.99
+    },
+    {
+      "word": "gift, ",
+      "success": true,
+      "start_s": 102.14761,
+      "end_s": 103.04521,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 103.16489,
+      "end_s": 103.16489,
+      "p_align": 0.99
+    },
+    {
+      "word": "treasure ",
+      "success": true,
+      "start_s": 103.22473,
+      "end_s": 103.64362,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 103.7633,
+      "end_s": 103.88298,
+      "p_align": 0.99
+    },
+    {
+      "word": "find\n",
+      "success": true,
+      "start_s": 103.98271,
+      "end_s": 105.07979,
+      "p_align": 0.99
+    },
+    {
+      "word": "With ",
+      "success": true,
+      "start_s": 105.15957,
+      "end_s": 105.39894,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 105.55851,
+      "end_s": 105.79787,
+      "p_align": 0.99
+    },
+    {
+      "word": "heart ",
+      "success": true,
+      "start_s": 105.89362,
+      "end_s": 106.2766,
+      "p_align": 0.99
+    },
+    {
+      "word": "full ",
+      "success": true,
+      "start_s": 106.33644,
+      "end_s": 106.51596,
+      "p_align": 0.99
+    },
+    {
+      "word": "of ",
+      "success": true,
+      "start_s": 106.63564,
+      "end_s": 106.75532,
+      "p_align": 0.99
+    },
+    {
+      "word": "hope ",
+      "success": true,
+      "start_s": 106.85505,
+      "end_s": 107.15426,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 107.26064,
+      "end_s": 107.4734,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 107.63298,
+      "end_s": 107.71277,
+      "p_align": 0.99
+    },
+    {
+      "word": "spirit ",
+      "success": true,
+      "start_s": 107.80585,
+      "end_s": 108.59043,
+      "p_align": 0.99
+    },
+    {
+      "word": "so ",
+      "success": true,
+      "start_s": 108.71011,
+      "end_s": 109.30851,
+      "p_align": 0.99
+    },
+    {
+      "word": "free\n",
+      "success": true,
+      "start_s": 109.40824,
+      "end_s": 112.02128,
+      "p_align": 0.99
+    },
+    {
+      "word": "Yeah, ",
+      "success": true,
+      "start_s": 112.08112,
+      "end_s": 112.30053,
+      "p_align": 0.99
+    },
+    {
+      "word": "I'm ",
+      "success": true,
+      "start_s": 112.34043,
+      "end_s": 112.65957,
+      "p_align": 0.99
+    },
+    {
+      "word": "chasing ",
+      "success": true,
+      "start_s": 112.72796,
+      "end_s": 113.1383,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 113.19149,
+      "end_s": 113.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun, ",
+      "success": true,
+      "start_s": 113.40426,
+      "end_s": 115.94681,
+      "p_align": 0.99
+    },
+    {
+      "word": "come ",
+      "success": true,
+      "start_s": 115.96277,
+      "end_s": 116.01064,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 116.11702,
+      "end_s": 116.48936,
+      "p_align": 0.99
+    },
+    {
+      "word": "chase ",
+      "success": true,
+      "start_s": 116.53723,
+      "end_s": 116.72872,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 116.8484,
+      "end_s": 116.96809,
+      "p_align": 0.99
+    },
+    {
+      "word": "with ",
+      "success": true,
+      "start_s": 117.02793,
+      "end_s": 117.20745,
+      "p_align": 0.99
+    },
+    {
+      "word": "me!\n\n",
+      "success": true,
+      "start_s": 117.32713,
+      "end_s": 121.36464,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Bridge - Building Energy, String Section, Harmonies]\nNo ",
+      "success": true,
+      "start_s": 121.36876,
+      "end_s": 121.59574,
+      "p_align": 0.99
+    },
+    {
+      "word": "looking ",
+      "success": true,
+      "start_s": 121.67553,
+      "end_s": 122.15426,
+      "p_align": 0.99
+    },
+    {
+      "word": "back, ",
+      "success": true,
+      "start_s": 122.25399,
+      "end_s": 122.61702,
+      "p_align": 0.99
+    },
+    {
+      "word": "just ",
+      "success": true,
+      "start_s": 122.68085,
+      "end_s": 122.87234,
+      "p_align": 0.99
+    },
+    {
+      "word": "forward ",
+      "success": true,
+      "start_s": 122.96353,
+      "end_s": 123.82979,
+      "p_align": 0.99
+    },
+    {
+      "word": "gaze\n",
+      "success": true,
+      "start_s": 123.86968,
+      "end_s": 125.34574,
+      "p_align": 0.99
+    },
+    {
+      "word": "Through ",
+      "success": true,
+      "start_s": 125.39134,
+      "end_s": 125.66489,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 125.74468,
+      "end_s": 125.90426,
+      "p_align": 0.99
+    },
+    {
+      "word": "light ",
+      "success": true,
+      "start_s": 125.98404,
+      "end_s": 126.30319,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 126.40957,
+      "end_s": 126.62234,
+      "p_align": 0.99
+    },
+    {
+      "word": "through ",
+      "success": true,
+      "start_s": 126.69073,
+      "end_s": 127.10106,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 127.20745,
+      "end_s": 127.5,
+      "p_align": 0.99
+    },
+    {
+      "word": "maze\n",
+      "success": true,
+      "start_s": 127.57979,
+      "end_s": 128.93617,
+      "p_align": 0.99
+    },
+    {
+      "word": "We're ",
+      "success": true,
+      "start_s": 128.97606,
+      "end_s": 129.25532,
+      "p_align": 0.99
+    },
+    {
+      "word": "gonna ",
+      "success": true,
+      "start_s": 129.33511,
+      "end_s": 129.65426,
+      "p_align": 0.99
+    },
+    {
+      "word": "shine, ",
+      "success": true,
+      "start_s": 129.75,
+      "end_s": 130.79787,
+      "p_align": 0.99
+    },
+    {
+      "word": "we're ",
+      "success": true,
+      "start_s": 130.82447,
+      "end_s": 131.17021,
+      "p_align": 0.99
+    },
+    {
+      "word": "gonna ",
+      "success": true,
+      "start_s": 131.25,
+      "end_s": 131.56915,
+      "p_align": 0.99
+    },
+    {
+      "word": "fly\n",
+      "success": true,
+      "start_s": 131.67553,
+      "end_s": 132.5266,
+      "p_align": 0.99
+    },
+    {
+      "word": "Reaching ",
+      "success": true,
+      "start_s": 132.61636,
+      "end_s": 133.24468,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 133.35106,
+      "end_s": 133.7234,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 133.82979,
+      "end_s": 134.12234,
+      "p_align": 0.99
+    },
+    {
+      "word": "endless ",
+      "success": true,
+      "start_s": 134.22872,
+      "end_s": 138.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "sky!\n\n",
+      "success": true,
+      "start_s": 138.1383,
+      "end_s": 139.24378,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Chorus - Euphoric, Wall of Sound, Ad-libs]\nChasing ",
+      "success": true,
+      "start_s": 139.2513,
+      "end_s": 139.62766,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 139.68085,
+      "end_s": 139.78723,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun, ",
+      "success": true,
+      "start_s": 139.89362,
+      "end_s": 140.55519,
+      "p_align": 0.99
+    },
+    {
+      "word": "leaving ",
+      "success": true,
+      "start_s": 140.60505,
+      "end_s": 140.90426,
+      "p_align": 0.99
+    },
+    {
+      "word": "shadows ",
+      "success": true,
+      "start_s": 140.99544,
+      "end_s": 141.54255,
+      "p_align": 0.99
+    },
+    {
+      "word": "behind (",
+      "success": true,
+      "start_s": 141.60904,
+      "end_s": 141.99136,
+      "p_align": 0.99
+    },
+    {
+      "word": "leaving ",
+      "success": true,
+      "start_s": 142.04122,
+      "end_s": 142.34043,
+      "p_align": 0.99
+    },
+    {
+      "word": "shadows!)\n",
+      "success": true,
+      "start_s": 142.39742,
+      "end_s": 142.78495,
+      "p_align": 0.99
+    },
+    {
+      "word": "Every ",
+      "success": true,
+      "start_s": 142.80775,
+      "end_s": 142.89894,
+      "p_align": 0.99
+    },
+    {
+      "word": "moment's ",
+      "success": true,
+      "start_s": 142.91223,
+      "end_s": 143.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 143.37766,
+      "end_s": 143.37766,
+      "p_align": 0.99
+    },
+    {
+      "word": "gift, ",
+      "success": true,
+      "start_s": 143.4375,
+      "end_s": 143.69681,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 143.7766,
+      "end_s": 143.7766,
+      "p_align": 0.99
+    },
+    {
+      "word": "treasure ",
+      "success": true,
+      "start_s": 143.78657,
+      "end_s": 143.85638,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 143.93617,
+      "end_s": 144.01596,
+      "p_align": 0.99
+    },
+    {
+      "word": "find (",
+      "success": true,
+      "start_s": 144.11569,
+      "end_s": 144.69415,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 144.73404,
+      "end_s": 144.73404,
+      "p_align": 0.99
+    },
+    {
+      "word": "treasure ",
+      "success": true,
+      "start_s": 144.79388,
+      "end_s": 145.21277,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 145.25266,
+      "end_s": 145.29255,
+      "p_align": 0.99
+    },
+    {
+      "word": "find!)\n",
+      "success": true,
+      "start_s": 145.39229,
+      "end_s": 147.10106,
+      "p_align": 0.99
+    },
+    {
+      "word": "With ",
+      "success": true,
+      "start_s": 147.12766,
+      "end_s": 147.20745,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 147.36702,
+      "end_s": 147.44681,
+      "p_align": 0.99
+    },
+    {
+      "word": "heart ",
+      "success": true,
+      "start_s": 147.5266,
+      "end_s": 147.84574,
+      "p_align": 0.99
+    },
+    {
+      "word": "full ",
+      "success": true,
+      "start_s": 147.90559,
+      "end_s": 148.08511,
+      "p_align": 0.99
+    },
+    {
+      "word": "of ",
+      "success": true,
+      "start_s": 148.20479,
+      "end_s": 148.32447,
+      "p_align": 0.99
+    },
+    {
+      "word": "hope ",
+      "success": true,
+      "start_s": 148.4242,
+      "end_s": 148.80319,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 148.88298,
+      "end_s": 149.04255,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 149.20213,
+      "end_s": 149.28191,
+      "p_align": 0.99
+    },
+    {
+      "word": "spirit ",
+      "success": true,
+      "start_s": 149.375,
+      "end_s": 150.23936,
+      "p_align": 0.99
+    },
+    {
+      "word": "so ",
+      "success": true,
+      "start_s": 150.35904,
+      "end_s": 150.95745,
+      "p_align": 0.99
+    },
+    {
+      "word": "free\n",
+      "success": true,
+      "start_s": 151.05718,
+      "end_s": 153.67021,
+      "p_align": 0.99
+    },
+    {
+      "word": "Yeah, ",
+      "success": true,
+      "start_s": 153.73005,
+      "end_s": 153.94947,
+      "p_align": 0.99
+    },
+    {
+      "word": "I'm ",
+      "success": true,
+      "start_s": 153.98936,
+      "end_s": 154.22872,
+      "p_align": 0.99
+    },
+    {
+      "word": "chasing ",
+      "success": true,
+      "start_s": 154.30851,
+      "end_s": 154.78723,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 154.84043,
+      "end_s": 154.94681,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun, ",
+      "success": true,
+      "start_s": 155.05319,
+      "end_s": 157.54787,
+      "p_align": 0.99
+    },
+    {
+      "word": "come ",
+      "success": true,
+      "start_s": 157.59574,
+      "end_s": 157.73936,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 157.81915,
+      "end_s": 157.97872,
+      "p_align": 0.99
+    },
+    {
+      "word": "chase ",
+      "success": true,
+      "start_s": 158.0266,
+      "end_s": 158.21809,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 158.33777,
+      "end_s": 158.45745,
+      "p_align": 0.99
+    },
+    {
+      "word": "with ",
+      "success": true,
+      "start_s": 158.51729,
+      "end_s": 158.69681,
+      "p_align": 0.99
+    },
+    {
+      "word": "me!\n\n",
+      "success": true,
+      "start_s": 158.81649,
+      "end_s": 161.75063,
+      "p_align": 0.99
+    },
+    {
+      "word": "[Outro - Fade Out, Synth Arpeggios, Echo]\nChasing ",
+      "success": true,
+      "start_s": 161.76158,
+      "end_s": 162.28723,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 162.36702,
+      "end_s": 162.5266,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun... ",
+      "success": true,
+      "start_s": 162.63298,
+      "end_s": 165.65426,
+      "p_align": 0.99
+    },
+    {
+      "word": "oh-oh-oh...\n",
+      "success": true,
+      "start_s": 165.68617,
+      "end_s": 172.73936,
+      "p_align": 0.99
+    },
+    {
+      "word": "Yeah, ",
+      "success": true,
+      "start_s": 172.81915,
+      "end_s": 173.11835,
+      "p_align": 0.99
+    },
+    {
+      "word": "chasing ",
+      "success": true,
+      "start_s": 173.17819,
+      "end_s": 173.53723,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 173.61702,
+      "end_s": 173.7766,
+      "p_align": 0.99
+    },
+    {
+      "word": "sun...\n\n",
+      "success": true,
+      "start_s": 173.86636,
+      "end_s": 174.49468,
+      "p_align": 0.99
+    }
+  ],
+  "alignedLyrics": [
+    {
+      "text": "(Oh-oh-oh) Yeah!",
+      "start_s": 3.1117021276595747,
+      "end_s": 10.851063829787234,
+      "words": [
+        {
+          "text": "(Oh",
+          "start_s": 3.1117021276595747,
+          "end_s": 3.271276595744681
+        },
+        {
+          "text": "-oh",
+          "start_s": 3.271276595744681,
+          "end_s": 3.5106382978723403
+        },
+        {
+          "text": "-oh)",
+          "start_s": 5.1861702127659575,
+          "end_s": 5.425531914893617
+        },
+        {
+          "text": " Yeah!",
+          "start_s": 10.372340425531915,
+          "end_s": 10.851063829787234
+        }
+      ]
+    },
+    {
+      "text": "Sunrise paints the window pane, a brand new day begins",
+      "start_s": 16.03723404255319,
+      "end_s": 21.3031914893617,
+      "words": [
+        {
+          "text": "Sunrise",
+          "start_s": 16.03723404255319,
+          "end_s": 16.356382978723403
+        },
+        {
+          "text": " paint",
+          "start_s": 16.356382978723403,
+          "end_s": 16.43617021276596
+        },
+        {
+          "text": "s",
+          "start_s": 16.43617021276596,
+          "end_s": 16.51595744680851
+        },
+        {
+          "text": " the",
+          "start_s": 16.75531914893617,
+          "end_s": 16.99468085106383
+        },
+        {
+          "text": " window",
+          "start_s": 16.99468085106383,
+          "end_s": 17.5531914893617
+        },
+        {
+          "text": " p",
+          "start_s": 17.872340425531917,
+          "end_s": 17.95212765957447
+        },
+        {
+          "text": "ane,",
+          "start_s": 17.95212765957447,
+          "end_s": 18.19148936170213
+        },
+        {
+          "text": " a",
+          "start_s": 18.829787234042552,
+          "end_s": 19.069148936170212
+        },
+        {
+          "text": " brand",
+          "start_s": 19.069148936170212,
+          "end_s": 19.54787234042553
+        },
+        {
+          "text": " new",
+          "start_s": 19.54787234042553,
+          "end_s": 19.78723404255319
+        },
+        {
+          "text": " day",
+          "start_s": 19.78723404255319,
+          "end_s": 20.106382978723403
+        },
+        {
+          "text": " begins",
+          "start_s": 20.74468085106383,
+          "end_s": 21.3031914893617
+        }
+      ]
+    },
+    {
+      "text": "Washing out the tired rain, letting all the light flood in",
+      "start_s": 23.29787234042553,
+      "end_s": 28.72340425531915,
+      "words": [
+        {
+          "text": "Was",
+          "start_s": 23.29787234042553,
+          "end_s": 23.53723404255319
+        },
+        {
+          "text": "hing",
+          "start_s": 23.53723404255319,
+          "end_s": 23.856382978723403
+        },
+        {
+          "text": " out",
+          "start_s": 23.856382978723403,
+          "end_s": 24.175531914893618
+        },
+        {
+          "text": " the",
+          "start_s": 24.25531914893617,
+          "end_s": 24.574468085106382
+        },
+        {
+          "text": " tired",
+          "start_s": 24.574468085106382,
+          "end_s": 25.0531914893617
+        },
+        {
+          "text": " rain,",
+          "start_s": 25.29255319148936,
+          "end_s": 25.69148936170213
+        },
+        {
+          "text": " letting",
+          "start_s": 26.80851063829787,
+          "end_s": 27.20744680851064
+        },
+        {
+          "text": " all",
+          "start_s": 27.20744680851064,
+          "end_s": 27.4468085106383
+        },
+        {
+          "text": " the",
+          "start_s": 27.4468085106383,
+          "end_s": 27.68617021276596
+        },
+        {
+          "text": " light",
+          "start_s": 27.68617021276596,
+          "end_s": 28.164893617021278
+        },
+        {
+          "text": " flood",
+          "start_s": 28.164893617021278,
+          "end_s": 28.48404255319149
+        },
+        {
+          "text": " in",
+          "start_s": 28.48404255319149,
+          "end_s": 28.72340425531915
+        }
+      ]
+    },
+    {
+      "text": "Got a feeling deep inside, a spark that starts to glow",
+      "start_s": 30.95744680851064,
+      "end_s": 36.3031914893617,
+      "words": [
+        {
+          "text": "Got",
+          "start_s": 30.95744680851064,
+          "end_s": 31.1968085106383
+        },
+        {
+          "text": " a",
+          "start_s": 31.1968085106383,
+          "end_s": 31.356382978723406
+        },
+        {
+          "text": " feeling",
+          "start_s": 31.51595744680851,
+          "end_s": 32.15425531914894
+        },
+        {
+          "text": " deep",
+          "start_s": 32.23404255319149,
+          "end_s": 32.63297872340426
+        },
+        {
+          "text": " inside,",
+          "start_s": 33.03191489361702,
+          "end_s": 33.590425531914896
+        },
+        {
+          "text": " a",
+          "start_s": 34.388297872340424,
+          "end_s": 34.62765957446808
+        },
+        {
+          "text": " spark",
+          "start_s": 34.62765957446808,
+          "end_s": 34.9468085106383
+        },
+        {
+          "text": " that",
+          "start_s": 34.9468085106383,
+          "end_s": 35.18617021276596
+        },
+        {
+          "text": " starts",
+          "start_s": 35.18617021276596,
+          "end_s": 35.66489361702128
+        },
+        {
+          "text": " to",
+          "start_s": 35.66489361702128,
+          "end_s": 35.90425531914894
+        },
+        {
+          "text": " glow",
+          "start_s": 35.90425531914894,
+          "end_s": 36.3031914893617
+        }
+      ]
+    },
+    {
+      "text": "Nothing left for me to hide, ready for the path I know",
+      "start_s": 38.45744680851064,
+      "end_s": 43.8031914893617,
+      "words": [
+        {
+          "text": "Nothing",
+          "start_s": 38.45744680851064,
+          "end_s": 39.015957446808514
+        },
+        {
+          "text": " left",
+          "start_s": 39.015957446808514,
+          "end_s": 39.41489361702128
+        },
+        {
+          "text": " for",
+          "start_s": 39.41489361702128,
+          "end_s": 39.65425531914894
+        },
+        {
+          "text": " me",
+          "start_s": 39.65425531914894,
+          "end_s": 39.8936170212766
+        },
+        {
+          "text": " to",
+          "start_s": 40.13297872340426,
+          "end_s": 40.37234042553192
+        },
+        {
+          "text": " hide,",
+          "start_s": 40.53191489361702,
+          "end_s": 40.930851063829785
+        },
+        {
+          "text": " ready",
+          "start_s": 41.569148936170215,
+          "end_s": 42.12765957446808
+        },
+        {
+          "text": " for",
+          "start_s": 42.20744680851064,
+          "end_s": 42.526595744680854
+        },
+        {
+          "text": " the",
+          "start_s": 42.526595744680854,
+          "end_s": 42.68617021276596
+        },
+        {
+          "text": " path",
+          "start_s": 42.68617021276596,
+          "end_s": 43.005319148936174
+        },
+        {
+          "text": " I",
+          "start_s": 43.005319148936174,
+          "end_s": 43.16489361702128
+        },
+        {
+          "text": " know",
+          "start_s": 43.40425531914894,
+          "end_s": 43.8031914893617
+        }
+      ]
+    },
+    {
+      "text": "Chasing the sun, leaving shadows behind",
+      "start_s": 44.601063829787236,
+      "end_s": 47.79255319148936,
+      "words": [
+        {
+          "text": "Chasing",
+          "start_s": 44.601063829787236,
+          "end_s": 45.079787234042556
+        },
+        {
+          "text": " the",
+          "start_s": 45.079787234042556,
+          "end_s": 45.319148936170215
+        },
+        {
+          "text": " sun,",
+          "start_s": 45.319148936170215,
+          "end_s": 45.638297872340424
+        },
+        {
+          "text": " leaving",
+          "start_s": 46.037234042553195,
+          "end_s": 46.43617021276596
+        },
+        {
+          "text": " shadows",
+          "start_s": 46.43617021276596,
+          "end_s": 47.07446808510638
+        },
+        {
+          "text": " behind",
+          "start_s": 47.23404255319149,
+          "end_s": 47.79255319148936
+        }
+      ]
+    },
+    {
+      "text": "Every moment's a gift, a treasure to find",
+      "start_s": 48.111702127659576,
+      "end_s": 51.3031914893617,
+      "words": [
+        {
+          "text": "Every",
+          "start_s": 48.111702127659576,
+          "end_s": 48.351063829787236
+        },
+        {
+          "text": " moment'",
+          "start_s": 48.351063829787236,
+          "end_s": 48.670212765957444
+        },
+        {
+          "text": "s a",
+          "start_s": 48.829787234042556,
+          "end_s": 49.069148936170215
+        },
+        {
+          "text": " gift,",
+          "start_s": 49.069148936170215,
+          "end_s": 49.46808510638298
+        },
+        {
+          "text": " a",
+          "start_s": 50.026595744680854,
+          "end_s": 50.18617021276596
+        },
+        {
+          "text": " treasure",
+          "start_s": 50.18617021276596,
+          "end_s": 50.74468085106383
+        },
+        {
+          "text": " to",
+          "start_s": 50.74468085106383,
+          "end_s": 50.90425531914894
+        },
+        {
+          "text": " find",
+          "start_s": 50.90425531914894,
+          "end_s": 51.3031914893617
+        }
+      ]
+    },
+    {
+      "text": "With a heart full of hope and a spirit so free",
+      "start_s": 52.420212765957444,
+      "end_s": 56.96808510638298,
+      "words": [
+        {
+          "text": "With",
+          "start_s": 52.420212765957444,
+          "end_s": 52.659574468085104
+        },
+        {
+          "text": " a",
+          "start_s": 52.659574468085104,
+          "end_s": 52.819148936170215
+        },
+        {
+          "text": " heart",
+          "start_s": 52.819148936170215,
+          "end_s": 53.297872340425535
+        },
+        {
+          "text": " full",
+          "start_s": 53.297872340425535,
+          "end_s": 53.45744680851064
+        },
+        {
+          "text": " of",
+          "start_s": 53.45744680851064,
+          "end_s": 53.61702127659574
+        },
+        {
+          "text": " hope",
+          "start_s": 53.61702127659574,
+          "end_s": 53.93617021276596
+        },
+        {
+          "text": " and",
+          "start_s": 53.93617021276596,
+          "end_s": 54.255319148936174
+        },
+        {
+          "text": " a",
+          "start_s": 54.57446808510638,
+          "end_s": 54.73404255319149
+        },
+        {
+          "text": " spirit",
+          "start_s": 54.73404255319149,
+          "end_s": 55.29255319148936
+        },
+        {
+          "text": " so",
+          "start_s": 55.452127659574465,
+          "end_s": 55.691489361702125
+        },
+        {
+          "text": " free",
+          "start_s": 56.569148936170215,
+          "end_s": 56.96808510638298
+        }
+      ]
+    },
+    {
+      "text": "Yeah, I'm chasing the sun, come and chase it with me!",
+      "start_s": 59.202127659574465,
+      "end_s": 64.54787234042553,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start_s": 59.202127659574465,
+          "end_s": 59.441489361702125
+        },
+        {
+          "text": " I'",
+          "start_s": 59.441489361702125,
+          "end_s": 59.52127659574468
+        },
+        {
+          "text": "m",
+          "start_s": 59.601063829787236,
+          "end_s": 59.680851063829785
+        },
+        {
+          "text": " chasing",
+          "start_s": 59.76063829787234,
+          "end_s": 60.23936170212766
+        },
+        {
+          "text": " the",
+          "start_s": 60.23936170212766,
+          "end_s": 60.47872340425532
+        },
+        {
+          "text": " sun,",
+          "start_s": 60.47872340425532,
+          "end_s": 60.797872340425535
+        },
+        {
+          "text": " come",
+          "start_s": 63.03191489361702,
+          "end_s": 63.27127659574468
+        },
+        {
+          "text": " and",
+          "start_s": 63.27127659574468,
+          "end_s": 63.51063829787234
+        },
+        {
+          "text": " chase",
+          "start_s": 63.51063829787234,
+          "end_s": 63.75
+        },
+        {
+          "text": " it",
+          "start_s": 63.75,
+          "end_s": 63.98936170212766
+        },
+        {
+          "text": " with",
+          "start_s": 63.98936170212766,
+          "end_s": 64.30851063829788
+        },
+        {
+          "text": " me!",
+          "start_s": 64.30851063829788,
+          "end_s": 64.54787234042553
+        }
+      ]
+    },
+    {
+      "text": "Little worries fade away, like clouds across the blue",
+      "start_s": 68.69680851063829,
+      "end_s": 74.04255319148936,
+      "words": [
+        {
+          "text": "Little",
+          "start_s": 68.69680851063829,
+          "end_s": 69.17553191489361
+        },
+        {
+          "text": " worries",
+          "start_s": 69.17553191489361,
+          "end_s": 69.81382978723404
+        },
+        {
+          "text": " fade",
+          "start_s": 69.97340425531915,
+          "end_s": 70.37234042553192
+        },
+        {
+          "text": " away,",
+          "start_s": 70.77127659574468,
+          "end_s": 71.17021276595744
+        },
+        {
+          "text": " like",
+          "start_s": 71.72872340425532,
+          "end_s": 72.04787234042553
+        },
+        {
+          "text": " clouds",
+          "start_s": 72.04787234042553,
+          "end_s": 72.6063829787234
+        },
+        {
+          "text": " across",
+          "start_s": 72.76595744680851,
+          "end_s": 73.32446808510639
+        },
+        {
+          "text": " the",
+          "start_s": 73.40425531914893,
+          "end_s": 73.6436170212766
+        },
+        {
+          "text": " blue",
+          "start_s": 73.6436170212766,
+          "end_s": 74.04255319148936
+        }
+      ]
+    },
+    {
+      "text": "Every breath a brand new day, a chance to start anew",
+      "start_s": 76.51595744680851,
+      "end_s": 81.1436170212766,
+      "words": [
+        {
+          "text": "Every",
+          "start_s": 76.51595744680851,
+          "end_s": 76.75531914893617
+        },
+        {
+          "text": " breath",
+          "start_s": 76.75531914893617,
+          "end_s": 77.23404255319149
+        },
+        {
+          "text": " a",
+          "start_s": 77.23404255319149,
+          "end_s": 77.3936170212766
+        },
+        {
+          "text": " brand",
+          "start_s": 77.47340425531915,
+          "end_s": 77.87234042553192
+        },
+        {
+          "text": " new",
+          "start_s": 77.87234042553192,
+          "end_s": 78.19148936170212
+        },
+        {
+          "text": " day,",
+          "start_s": 78.35106382978724,
+          "end_s": 78.67021276595744
+        },
+        {
+          "text": " a",
+          "start_s": 79.30851063829788,
+          "end_s": 79.54787234042553
+        },
+        {
+          "text": " chance",
+          "start_s": 79.54787234042553,
+          "end_s": 80.02659574468085
+        },
+        {
+          "text": " to",
+          "start_s": 80.02659574468085,
+          "end_s": 80.26595744680851
+        },
+        {
+          "text": " start",
+          "start_s": 80.26595744680851,
+          "end_s": 80.74468085106383
+        },
+        {
+          "text": " an",
+          "start_s": 80.82446808510639,
+          "end_s": 80.98404255319149
+        },
+        {
+          "text": "e",
+          "start_s": 80.98404255319149,
+          "end_s": 81.06382978723404
+        },
+        {
+          "text": "w",
+          "start_s": 81.06382978723404,
+          "end_s": 81.1436170212766
+        }
+      ]
+    },
+    {
+      "text": "Hear the rhythm, feel the beat, guiding every step",
+      "start_s": 81.30319148936171,
+      "end_s": 89.20212765957447,
+      "words": [
+        {
+          "text": "Hear",
+          "start_s": 81.30319148936171,
+          "end_s": 81.4627659574468
+        },
+        {
+          "text": " the",
+          "start_s": 81.4627659574468,
+          "end_s": 81.62234042553192
+        },
+        {
+          "text": " rhythm,",
+          "start_s": 81.62234042553192,
+          "end_s": 82.18085106382979
+        },
+        {
+          "text": " feel",
+          "start_s": 83.8563829787234,
+          "end_s": 84.01595744680851
+        },
+        {
+          "text": " the",
+          "start_s": 84.01595744680851,
+          "end_s": 84.17553191489361
+        },
+        {
+          "text": " beat,",
+          "start_s": 84.17553191489361,
+          "end_s": 84.57446808510639
+        },
+        {
+          "text": " gu",
+          "start_s": 87.6063829787234,
+          "end_s": 87.92553191489361
+        },
+        {
+          "text": "iding",
+          "start_s": 87.92553191489361,
+          "end_s": 88.32446808510639
+        },
+        {
+          "text": " every",
+          "start_s": 88.56382978723404,
+          "end_s": 88.80319148936171
+        },
+        {
+          "text": " step",
+          "start_s": 88.80319148936171,
+          "end_s": 89.20212765957447
+        }
+      ]
+    },
+    {
+      "text": "Life is always bittersweet, but promises are kept",
+      "start_s": 91.3563829787234,
+      "end_s": 96.78191489361703,
+      "words": [
+        {
+          "text": "Life",
+          "start_s": 91.3563829787234,
+          "end_s": 91.59574468085107
+        },
+        {
+          "text": " is",
+          "start_s": 91.59574468085107,
+          "end_s": 91.83510638297872
+        },
+        {
+          "text": " always",
+          "start_s": 92.31382978723404,
+          "end_s": 92.63297872340425
+        },
+        {
+          "text": " bit",
+          "start_s": 92.63297872340425,
+          "end_s": 92.95212765957447
+        },
+        {
+          "text": "ters",
+          "start_s": 93.11170212765957,
+          "end_s": 93.43085106382979
+        },
+        {
+          "text": "weet,",
+          "start_s": 93.51063829787235,
+          "end_s": 93.82978723404256
+        },
+        {
+          "text": " but",
+          "start_s": 94.38829787234043,
+          "end_s": 94.70744680851064
+        },
+        {
+          "text": " promises",
+          "start_s": 94.70744680851064,
+          "end_s": 95.42553191489361
+        },
+        {
+          "text": " are",
+          "start_s": 95.90425531914893,
+          "end_s": 96.22340425531915
+        },
+        {
+          "text": " kept",
+          "start_s": 96.38297872340425,
+          "end_s": 96.78191489361703
+        }
+      ]
+    },
+    {
+      "text": "Chasing the sun, leaving shadows behind",
+      "start_s": 97.5,
+      "end_s": 100.69148936170212,
+      "words": [
+        {
+          "text": "Chasing",
+          "start_s": 97.5,
+          "end_s": 98.05851063829788
+        },
+        {
+          "text": " the",
+          "start_s": 98.05851063829788,
+          "end_s": 98.29787234042553
+        },
+        {
+          "text": " sun,",
+          "start_s": 98.29787234042553,
+          "end_s": 98.61702127659575
+        },
+        {
+          "text": " leaving",
+          "start_s": 98.93617021276596,
+          "end_s": 99.41489361702128
+        },
+        {
+          "text": " shadows",
+          "start_s": 99.41489361702128,
+          "end_s": 100.05319148936171
+        },
+        {
+          "text": " behind",
+          "start_s": 100.13297872340425,
+          "end_s": 100.69148936170212
+        }
+      ]
+    },
+    {
+      "text": "Every moment's a gift, a treasure to find",
+      "start_s": 101.09042553191489,
+      "end_s": 104.28191489361703,
+      "words": [
+        {
+          "text": "Every",
+          "start_s": 101.09042553191489,
+          "end_s": 101.32978723404256
+        },
+        {
+          "text": " moment'",
+          "start_s": 101.32978723404256,
+          "end_s": 101.64893617021276
+        },
+        {
+          "text": "s",
+          "start_s": 101.72872340425532,
+          "end_s": 101.80851063829788
+        },
+        {
+          "text": " a",
+          "start_s": 101.80851063829788,
+          "end_s": 101.96808510638299
+        },
+        {
+          "text": " gift,",
+          "start_s": 102.04787234042553,
+          "end_s": 102.4468085106383
+        },
+        {
+          "text": " a",
+          "start_s": 102.92553191489361,
+          "end_s": 103.16489361702128
+        },
+        {
+          "text": " treasure",
+          "start_s": 103.16489361702128,
+          "end_s": 103.6436170212766
+        },
+        {
+          "text": " to",
+          "start_s": 103.6436170212766,
+          "end_s": 103.88297872340425
+        },
+        {
+          "text": " find",
+          "start_s": 103.88297872340425,
+          "end_s": 104.28191489361703
+        }
+      ]
+    },
+    {
+      "text": "With a heart full of hope and a spirit so free",
+      "start_s": 105.07978723404256,
+      "end_s": 109.70744680851064,
+      "words": [
+        {
+          "text": "With",
+          "start_s": 105.07978723404256,
+          "end_s": 105.39893617021276
+        },
+        {
+          "text": " a",
+          "start_s": 105.39893617021276,
+          "end_s": 105.55851063829788
+        },
+        {
+          "text": " heart",
+          "start_s": 105.79787234042553,
+          "end_s": 106.27659574468085
+        },
+        {
+          "text": " full",
+          "start_s": 106.27659574468085,
+          "end_s": 106.51595744680851
+        },
+        {
+          "text": " of",
+          "start_s": 106.51595744680851,
+          "end_s": 106.75531914893617
+        },
+        {
+          "text": " hope",
+          "start_s": 106.75531914893617,
+          "end_s": 107.15425531914893
+        },
+        {
+          "text": " and",
+          "start_s": 107.15425531914893,
+          "end_s": 107.47340425531915
+        },
+        {
+          "text": " a",
+          "start_s": 107.47340425531915,
+          "end_s": 107.63297872340425
+        },
+        {
+          "text": " spirit",
+          "start_s": 107.7127659574468,
+          "end_s": 108.27127659574468
+        },
+        {
+          "text": " so",
+          "start_s": 108.59042553191489,
+          "end_s": 108.82978723404256
+        },
+        {
+          "text": " free",
+          "start_s": 109.30851063829788,
+          "end_s": 109.70744680851064
+        }
+      ]
+    },
+    {
+      "text": "Yeah, I'm chasing the sun, come and chase it with me!",
+      "start_s": 112.02127659574468,
+      "end_s": 117.4468085106383,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start_s": 112.02127659574468,
+          "end_s": 112.26063829787235
+        },
+        {
+          "text": " I'",
+          "start_s": 112.26063829787235,
+          "end_s": 112.34042553191489
+        },
+        {
+          "text": "m",
+          "start_s": 112.42021276595744,
+          "end_s": 112.5
+        },
+        {
+          "text": " chasing",
+          "start_s": 112.65957446808511,
+          "end_s": 113.13829787234043
+        },
+        {
+          "text": " the",
+          "start_s": 113.13829787234043,
+          "end_s": 113.29787234042553
+        },
+        {
+          "text": " sun,",
+          "start_s": 113.29787234042553,
+          "end_s": 113.61702127659575
+        },
+        {
+          "text": " come",
+          "start_s": 115.93085106382979,
+          "end_s": 116.01063829787235
+        },
+        {
+          "text": " and",
+          "start_s": 116.01063829787235,
+          "end_s": 116.32978723404256
+        },
+        {
+          "text": " chase",
+          "start_s": 116.48936170212767,
+          "end_s": 116.72872340425532
+        },
+        {
+          "text": " it",
+          "start_s": 116.72872340425532,
+          "end_s": 116.96808510638299
+        },
+        {
+          "text": " with",
+          "start_s": 116.96808510638299,
+          "end_s": 117.20744680851064
+        },
+        {
+          "text": " me!",
+          "start_s": 117.20744680851064,
+          "end_s": 117.4468085106383
+        }
+      ]
+    },
+    {
+      "text": "No looking back, just forward gaze",
+      "start_s": 121.3563829787234,
+      "end_s": 124.06914893617021,
+      "words": [
+        {
+          "text": "No",
+          "start_s": 121.3563829787234,
+          "end_s": 121.59574468085107
+        },
+        {
+          "text": " looking",
+          "start_s": 121.59574468085107,
+          "end_s": 122.15425531914893
+        },
+        {
+          "text": " back,",
+          "start_s": 122.15425531914893,
+          "end_s": 122.55319148936171
+        },
+        {
+          "text": " just",
+          "start_s": 122.55319148936171,
+          "end_s": 122.87234042553192
+        },
+        {
+          "text": " forward",
+          "start_s": 122.87234042553192,
+          "end_s": 123.51063829787235
+        },
+        {
+          "text": " ga",
+          "start_s": 123.82978723404256,
+          "end_s": 123.90957446808511
+        },
+        {
+          "text": "ze",
+          "start_s": 123.90957446808511,
+          "end_s": 124.06914893617021
+        }
+      ]
+    },
+    {
+      "text": "Through the light and through the maze",
+      "start_s": 125.34574468085107,
+      "end_s": 127.81914893617021,
+      "words": [
+        {
+          "text": "Through",
+          "start_s": 125.34574468085107,
+          "end_s": 125.66489361702128
+        },
+        {
+          "text": " the",
+          "start_s": 125.66489361702128,
+          "end_s": 125.90425531914893
+        },
+        {
+          "text": " light",
+          "start_s": 125.90425531914893,
+          "end_s": 126.30319148936171
+        },
+        {
+          "text": " and",
+          "start_s": 126.30319148936171,
+          "end_s": 126.62234042553192
+        },
+        {
+          "text": " through",
+          "start_s": 126.62234042553192,
+          "end_s": 127.10106382978724
+        },
+        {
+          "text": " the",
+          "start_s": 127.10106382978724,
+          "end_s": 127.42021276595744
+        },
+        {
+          "text": " ma",
+          "start_s": 127.5,
+          "end_s": 127.65957446808511
+        },
+        {
+          "text": "ze",
+          "start_s": 127.65957446808511,
+          "end_s": 127.81914893617021
+        }
+      ]
+    },
+    {
+      "text": "We're gonna shine, we're gonna fly",
+      "start_s": 128.93617021276597,
+      "end_s": 131.88829787234042,
+      "words": [
+        {
+          "text": "We'",
+          "start_s": 128.93617021276597,
+          "end_s": 129.0159574468085
+        },
+        {
+          "text": "re",
+          "start_s": 129.09574468085106,
+          "end_s": 129.25531914893617
+        },
+        {
+          "text": " gonna",
+          "start_s": 129.25531914893617,
+          "end_s": 129.65425531914894
+        },
+        {
+          "text": " shine,",
+          "start_s": 129.65425531914894,
+          "end_s": 130.13297872340425
+        },
+        {
+          "text": " we'",
+          "start_s": 130.7712765957447,
+          "end_s": 130.85106382978722
+        },
+        {
+          "text": "re",
+          "start_s": 130.93085106382978,
+          "end_s": 131.0904255319149
+        },
+        {
+          "text": " gonna",
+          "start_s": 131.17021276595744,
+          "end_s": 131.56914893617022
+        },
+        {
+          "text": " fly",
+          "start_s": 131.56914893617022,
+          "end_s": 131.88829787234042
+        }
+      ]
+    },
+    {
+      "text": "Reaching for the endless sky!",
+      "start_s": 132.52659574468086,
+      "end_s": 138.35106382978722,
+      "words": [
+        {
+          "text": "Reaching",
+          "start_s": 132.52659574468086,
+          "end_s": 133.24468085106383
+        },
+        {
+          "text": " for",
+          "start_s": 133.24468085106383,
+          "end_s": 133.56382978723406
+        },
+        {
+          "text": " the",
+          "start_s": 133.72340425531914,
+          "end_s": 134.04255319148936
+        },
+        {
+          "text": " end",
+          "start_s": 134.12234042553192,
+          "end_s": 134.44148936170214
+        },
+        {
+          "text": "less",
+          "start_s": 136.27659574468086,
+          "end_s": 136.59574468085106
+        },
+        {
+          "text": " sky!",
+          "start_s": 138.03191489361703,
+          "end_s": 138.35106382978722
+        }
+      ]
+    },
+    {
+      "text": "Chasing the sun, leaving shadows behind (leaving shadows!)",
+      "start_s": 139.22872340425533,
+      "end_s": 142.73936170212767,
+      "words": [
+        {
+          "text": "Chasing",
+          "start_s": 139.22872340425533,
+          "end_s": 139.62765957446808
+        },
+        {
+          "text": " the",
+          "start_s": 139.62765957446808,
+          "end_s": 139.7872340425532
+        },
+        {
+          "text": " sun,",
+          "start_s": 139.7872340425532,
+          "end_s": 140.10638297872342
+        },
+        {
+          "text": " leaving",
+          "start_s": 140.50531914893617,
+          "end_s": 140.90425531914894
+        },
+        {
+          "text": " shadows",
+          "start_s": 140.90425531914894,
+          "end_s": 141.54255319148936
+        },
+        {
+          "text": " behind",
+          "start_s": 141.54255319148936,
+          "end_s": 141.94148936170214
+        },
+        {
+          "text": " (leaving",
+          "start_s": 141.94148936170214,
+          "end_s": 142.3404255319149
+        },
+        {
+          "text": " shadows!)",
+          "start_s": 142.3404255319149,
+          "end_s": 142.73936170212767
+        }
+      ]
+    },
+    {
+      "text": "Every moment's a gift, a treasure to find (a treasure to find!)",
+      "start_s": 142.73936170212767,
+      "end_s": 145.69148936170214,
+      "words": [
+        {
+          "text": "Every",
+          "start_s": 142.73936170212767,
+          "end_s": 142.89893617021278
+        },
+        {
+          "text": " moment'",
+          "start_s": 142.89893617021278,
+          "end_s": 142.97872340425533
+        },
+        {
+          "text": "s",
+          "start_s": 143.05851063829786,
+          "end_s": 143.13829787234042
+        },
+        {
+          "text": " a",
+          "start_s": 143.29787234042553,
+          "end_s": 143.37765957446808
+        },
+        {
+          "text": " gift,",
+          "start_s": 143.37765957446808,
+          "end_s": 143.61702127659575
+        },
+        {
+          "text": " a",
+          "start_s": 143.61702127659575,
+          "end_s": 143.77659574468086
+        },
+        {
+          "text": " treasure",
+          "start_s": 143.77659574468086,
+          "end_s": 143.85638297872342
+        },
+        {
+          "text": " to",
+          "start_s": 143.85638297872342,
+          "end_s": 144.0159574468085
+        },
+        {
+          "text": " find",
+          "start_s": 144.0159574468085,
+          "end_s": 144.41489361702128
+        },
+        {
+          "text": " (a",
+          "start_s": 144.65425531914894,
+          "end_s": 144.7340425531915
+        },
+        {
+          "text": " treasure",
+          "start_s": 144.7340425531915,
+          "end_s": 145.2127659574468
+        },
+        {
+          "text": " to",
+          "start_s": 145.2127659574468,
+          "end_s": 145.29255319148936
+        },
+        {
+          "text": " find!)",
+          "start_s": 145.29255319148936,
+          "end_s": 145.69148936170214
+        }
+      ]
+    },
+    {
+      "text": "With a heart full of hope and a spirit so free",
+      "start_s": 147.04787234042553,
+      "end_s": 151.35638297872342,
+      "words": [
+        {
+          "text": "With",
+          "start_s": 147.04787234042553,
+          "end_s": 147.20744680851064
+        },
+        {
+          "text": " a",
+          "start_s": 147.20744680851064,
+          "end_s": 147.36702127659575
+        },
+        {
+          "text": " heart",
+          "start_s": 147.4468085106383,
+          "end_s": 147.84574468085106
+        },
+        {
+          "text": " full",
+          "start_s": 147.84574468085106,
+          "end_s": 148.08510638297872
+        },
+        {
+          "text": " of",
+          "start_s": 148.08510638297872,
+          "end_s": 148.3244680851064
+        },
+        {
+          "text": " hope",
+          "start_s": 148.3244680851064,
+          "end_s": 148.72340425531914
+        },
+        {
+          "text": " and",
+          "start_s": 148.8031914893617,
+          "end_s": 149.04255319148936
+        },
+        {
+          "text": " a",
+          "start_s": 149.04255319148936,
+          "end_s": 149.20212765957447
+        },
+        {
+          "text": " spirit",
+          "start_s": 149.28191489361703,
+          "end_s": 149.8404255319149
+        },
+        {
+          "text": " so",
+          "start_s": 150.23936170212767,
+          "end_s": 150.47872340425533
+        },
+        {
+          "text": " free",
+          "start_s": 150.95744680851064,
+          "end_s": 151.35638297872342
+        }
+      ]
+    },
+    {
+      "text": "Yeah, I'm chasing the sun, come and chase it with me!",
+      "start_s": 153.67021276595744,
+      "end_s": 158.93617021276597,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start_s": 153.67021276595744,
+          "end_s": 153.9095744680851
+        },
+        {
+          "text": " I'",
+          "start_s": 153.9095744680851,
+          "end_s": 153.98936170212767
+        },
+        {
+          "text": "m",
+          "start_s": 154.06914893617022,
+          "end_s": 154.14893617021278
+        },
+        {
+          "text": " chasing",
+          "start_s": 154.22872340425533,
+          "end_s": 154.7872340425532
+        },
+        {
+          "text": " the",
+          "start_s": 154.7872340425532,
+          "end_s": 154.9468085106383
+        },
+        {
+          "text": " sun,",
+          "start_s": 154.9468085106383,
+          "end_s": 155.2659574468085
+        },
+        {
+          "text": " come",
+          "start_s": 157.5,
+          "end_s": 157.73936170212767
+        },
+        {
+          "text": " and",
+          "start_s": 157.73936170212767,
+          "end_s": 157.97872340425533
+        },
+        {
+          "text": " chase",
+          "start_s": 157.97872340425533,
+          "end_s": 158.21808510638297
+        },
+        {
+          "text": " it",
+          "start_s": 158.21808510638297,
+          "end_s": 158.45744680851064
+        },
+        {
+          "text": " with",
+          "start_s": 158.45744680851064,
+          "end_s": 158.6968085106383
+        },
+        {
+          "text": " me!",
+          "start_s": 158.6968085106383,
+          "end_s": 158.93617021276597
+        }
+      ]
+    },
+    {
+      "text": "Chasing the sun... oh-oh-oh...",
+      "start_s": 161.72872340425533,
+      "end_s": 166.5159574468085,
+      "words": [
+        {
+          "text": "Chasing",
+          "start_s": 161.72872340425533,
+          "end_s": 162.2872340425532
+        },
+        {
+          "text": " the",
+          "start_s": 162.2872340425532,
+          "end_s": 162.52659574468086
+        },
+        {
+          "text": " sun...",
+          "start_s": 162.52659574468086,
+          "end_s": 162.84574468085106
+        },
+        {
+          "text": " oh",
+          "start_s": 165.55851063829786,
+          "end_s": 165.71808510638297
+        },
+        {
+          "text": "-oh",
+          "start_s": 165.71808510638297,
+          "end_s": 165.95744680851064
+        },
+        {
+          "text": "-oh...",
+          "start_s": 166.27659574468086,
+          "end_s": 166.5159574468085
+        }
+      ]
+    },
+    {
+      "text": "Yeah, chasing the sun...",
+      "start_s": 172.5,
+      "end_s": 174.49468085106383,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start_s": 172.5,
+          "end_s": 173.05851063829786
+        },
+        {
+          "text": " chasing",
+          "start_s": 173.05851063829786,
+          "end_s": 173.5372340425532
+        },
+        {
+          "text": " the",
+          "start_s": 173.5372340425532,
+          "end_s": 173.77659574468086
+        },
+        {
+          "text": " sun...",
+          "start_s": 173.77659574468086,
+          "end_s": 174.49468085106383
+        }
+      ]
+    }
+  ]
+}

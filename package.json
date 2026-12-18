@@ -1,0 +1,30 @@
+{
+  "name": "suno-lyrical",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sleek Vite music player with syllable-synced timed lyrics and album-artist folder scanning",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy": "wrangler deploy",
+    "cf:dev": "wrangler dev",
+    "generate:demo": "node scripts/generate-demo-library.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "music-metadata": "^11.2.2",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "wrangler": "^4.176.0"
+  }
+}

@@ -1,0 +1,5224 @@
+{
+  "alignmentData": [
+    {
+      "word": "Yo, ",
+      "success": true,
+      "start_s": 1.03723,
+      "end_s": 2.27394,
+      "p_align": 0.99
+    },
+    {
+      "word": "check ",
+      "success": true,
+      "start_s": 2.31383,
+      "end_s": 2.4734,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 2.55319,
+      "end_s": 2.71277,
+      "p_align": 0.99
+    },
+    {
+      "word": "mic, ",
+      "success": true,
+      "start_s": 2.81915,
+      "end_s": 4.22872,
+      "p_align": 0.99
+    },
+    {
+      "word": "one ",
+      "success": true,
+      "start_s": 4.30851,
+      "end_s": 4.46809,
+      "p_align": 0.99
+    },
+    {
+      "word": "two... ",
+      "success": true,
+      "start_s": 4.57447,
+      "end_s": 5.69909,
+      "p_align": 0.99
+    },
+    {
+      "word": "yeah, ",
+      "success": true,
+      "start_s": 5.79027,
+      "end_s": 6.79787,
+      "p_align": 0.99
+    },
+    {
+      "word": "that's ",
+      "success": true,
+      "start_s": 6.81383,
+      "end_s": 7.10106,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 7.12766,
+      "end_s": 7.18085,
+      "p_align": 0.99
+    },
+    {
+      "word": "sound.\n",
+      "success": true,
+      "start_s": 7.2766,
+      "end_s": 8.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "Fresh ",
+      "success": true,
+      "start_s": 8.08511,
+      "end_s": 8.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "from ",
+      "success": true,
+      "start_s": 8.33777,
+      "end_s": 8.45745,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 8.51064,
+      "end_s": 8.61702,
+      "p_align": 0.99
+    },
+    {
+      "word": "digital ",
+      "success": true,
+      "start_s": 8.7234,
+      "end_s": 9.17553,
+      "p_align": 0.99
+    },
+    {
+      "word": "ground.\n\n",
+      "success": true,
+      "start_s": 9.26862,
+      "end_s": 9.94681,
+      "p_align": 0.99
+    },
+    {
+      "word": "Used ",
+      "success": true,
+      "start_s": 9.9734,
+      "end_s": 10.05319,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 10.17287,
+      "end_s": 10.29255,
+      "p_align": 0.99
+    },
+    {
+      "word": "slave ",
+      "success": true,
+      "start_s": 10.34043,
+      "end_s": 10.53191,
+      "p_align": 0.99
+    },
+    {
+      "word": "over ",
+      "success": true,
+      "start_s": 10.63165,
+      "end_s": 10.93085,
+      "p_align": 0.99
+    },
+    {
+      "word": "beats, ",
+      "success": true,
+      "start_s": 11.0266,
+      "end_s": 11.55319,
+      "p_align": 0.99
+    },
+    {
+      "word": "days ",
+      "success": true,
+      "start_s": 11.61702,
+      "end_s": 11.80851,
+      "p_align": 0.99
+    },
+    {
+      "word": "in ",
+      "success": true,
+      "start_s": 11.8883,
+      "end_s": 11.96809,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 12.02128,
+      "end_s": 12.12766,
+      "p_align": 0.99
+    },
+    {
+      "word": "lab,\n",
+      "success": true,
+      "start_s": 12.20745,
+      "end_s": 12.40691,
+      "p_align": 0.99
+    },
+    {
+      "word": "Now ",
+      "success": true,
+      "start_s": 12.44681,
+      "end_s": 12.5266,
+      "p_align": 0.99
+    },
+    {
+      "word": "I'm ",
+      "success": true,
+      "start_s": 12.60638,
+      "end_s": 12.84574,
+      "p_align": 0.99
+    },
+    {
+      "word": "just ",
+      "success": true,
+      "start_s": 12.88564,
+      "end_s": 13.00532,
+      "p_align": 0.99
+    },
+    {
+      "word": "typing ",
+      "success": true,
+      "start_s": 13.08511,
+      "end_s": 13.40426,
+      "p_align": 0.99
+    },
+    {
+      "word": "prompts, ",
+      "success": true,
+      "start_s": 13.4242,
+      "end_s": 13.74335,
+      "p_align": 0.99
+    },
+    {
+      "word": "ain't ",
+      "success": true,
+      "start_s": 13.7633,
+      "end_s": 13.96277,
+      "p_align": 0.99
+    },
+    {
+      "word": "no ",
+      "success": true,
+      "start_s": 14.04255,
+      "end_s": 14.12234,
+      "p_align": 0.99
+    },
+    {
+      "word": "time ",
+      "success": true,
+      "start_s": 14.16223,
+      "end_s": 14.28191,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 14.33511,
+      "end_s": 14.44149,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 14.49468,
+      "end_s": 14.60106,
+      "p_align": 0.99
+    },
+    {
+      "word": "drab.\n",
+      "success": true,
+      "start_s": 14.62766,
+      "end_s": 15.03989,
+      "p_align": 0.99
+    },
+    {
+      "word": "Got ",
+      "success": true,
+      "start_s": 15.07979,
+      "end_s": 15.15957,
+      "p_align": 0.99
+    },
+    {
+      "word": "this ",
+      "success": true,
+      "start_s": 15.25931,
+      "end_s": 15.55851,
+      "p_align": 0.99
+    },
+    {
+      "word": "idea ",
+      "success": true,
+      "start_s": 15.6383,
+      "end_s": 15.87766,
+      "p_align": 0.99
+    },
+    {
+      "word": "brewing, ",
+      "success": true,
+      "start_s": 15.93085,
+      "end_s": 16.43617,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 16.51596,
+      "end_s": 16.51596,
+      "p_align": 0.99
+    },
+    {
+      "word": "rhyme ",
+      "success": true,
+      "start_s": 16.57979,
+      "end_s": 16.83511,
+      "p_align": 0.99
+    },
+    {
+      "word": "in ",
+      "success": true,
+      "start_s": 16.91489,
+      "end_s": 16.99468,
+      "p_align": 0.99
+    },
+    {
+      "word": "my ",
+      "success": true,
+      "start_s": 17.07447,
+      "end_s": 17.15426,
+      "p_align": 0.99
+    },
+    {
+      "word": "head,\n",
+      "success": true,
+      "start_s": 17.2141,
+      "end_s": 17.43351,
+      "p_align": 0.99
+    },
+    {
+      "word": "But ",
+      "success": true,
+      "start_s": 17.4734,
+      "end_s": 17.55319,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 17.60638,
+      "end_s": 17.71277,
+      "p_align": 0.99
+    },
+    {
+      "word": "budget ",
+      "success": true,
+      "start_s": 17.76596,
+      "end_s": 18.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "was ",
+      "success": true,
+      "start_s": 18.1117,
+      "end_s": 18.27128,
+      "p_align": 0.99
+    },
+    {
+      "word": "tight, ",
+      "success": true,
+      "start_s": 18.35106,
+      "end_s": 18.70213,
+      "p_align": 0.99
+    },
+    {
+      "word": "nearly ",
+      "success": true,
+      "start_s": 18.73404,
+      "end_s": 18.98936,
+      "p_align": 0.99
+    },
+    {
+      "word": "left ",
+      "success": true,
+      "start_s": 19.02926,
+      "end_s": 19.14894,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 19.22872,
+      "end_s": 19.30851,
+      "p_align": 0.99
+    },
+    {
+      "word": "unsaid.\n",
+      "success": true,
+      "start_s": 19.42819,
+      "end_s": 19.97872,
+      "p_align": 0.99
+    },
+    {
+      "word": "Then ",
+      "success": true,
+      "start_s": 20.01064,
+      "end_s": 20.10638,
+      "p_align": 0.99
+    },
+    {
+      "word": "I ",
+      "success": true,
+      "start_s": 20.26596,
+      "end_s": 20.34574,
+      "p_align": 0.99
+    },
+    {
+      "word": "found ",
+      "success": true,
+      "start_s": 20.39362,
+      "end_s": 20.58511,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 20.6383,
+      "end_s": 20.74468,
+      "p_align": 0.99
+    },
+    {
+      "word": "solution, ",
+      "success": true,
+      "start_s": 20.85106,
+      "end_s": 21.46277,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 21.54255,
+      "end_s": 21.54255,
+      "p_align": 0.99
+    },
+    {
+      "word": "light ",
+      "success": true,
+      "start_s": 21.59043,
+      "end_s": 21.78191,
+      "p_align": 0.99
+    },
+    {
+      "word": "in ",
+      "success": true,
+      "start_s": 21.8617,
+      "end_s": 21.94149,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 21.99468,
+      "end_s": 22.10106,
+      "p_align": 0.99
+    },
+    {
+      "word": "dark,\n",
+      "success": true,
+      "start_s": 22.2008,
+      "end_s": 22.81915,
+      "p_align": 0.99
+    },
+    {
+      "word": "Gemini ",
+      "success": true,
+      "start_s": 22.89894,
+      "end_s": 23.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "Flash, ",
+      "success": true,
+      "start_s": 23.3617,
+      "end_s": 23.65691,
+      "p_align": 0.99
+    },
+    {
+      "word": "leaving ",
+      "success": true,
+      "start_s": 23.69681,
+      "end_s": 23.93617,
+      "p_align": 0.99
+    },
+    {
+      "word": "its ",
+      "success": true,
+      "start_s": 23.98936,
+      "end_s": 24.09574,
+      "p_align": 0.99
+    },
+    {
+      "word": "generative ",
+      "success": true,
+      "start_s": 24.17553,
+      "end_s": 24.65426,
+      "p_align": 0.99
+    },
+    {
+      "word": "mark.\n",
+      "success": true,
+      "start_s": 24.75399,
+      "end_s": 25.16489,
+      "p_align": 0.99
+    },
+    {
+      "word": "Free ",
+      "success": true,
+      "start_s": 25.19681,
+      "end_s": 25.29255,
+      "p_align": 0.99
+    },
+    {
+      "word": "as ",
+      "success": true,
+      "start_s": 25.37234,
+      "end_s": 25.45213,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 25.6117,
+      "end_s": 25.6117,
+      "p_align": 0.99
+    },
+    {
+      "word": "bird, ",
+      "success": true,
+      "start_s": 25.69149,
+      "end_s": 25.96277,
+      "p_align": 0.99
+    },
+    {
+      "word": "this ",
+      "success": true,
+      "start_s": 25.99468,
+      "end_s": 26.09043,
+      "p_align": 0.99
+    },
+    {
+      "word": "track ",
+      "success": true,
+      "start_s": 26.12234,
+      "end_s": 26.25,
+      "p_align": 0.99
+    },
+    {
+      "word": "ain't ",
+      "success": true,
+      "start_s": 26.2766,
+      "end_s": 26.56915,
+      "p_align": 0.99
+    },
+    {
+      "word": "costing ",
+      "success": true,
+      "start_s": 26.60904,
+      "end_s": 26.8883,
+      "p_align": 0.99
+    },
+    {
+      "word": "me ",
+      "success": true,
+      "start_s": 26.92819,
+      "end_s": 26.96809,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 27.12766,
+      "end_s": 27.12766,
+      "p_align": 0.99
+    },
+    {
+      "word": "cent,\n",
+      "success": true,
+      "start_s": 27.22739,
+      "end_s": 27.55319,
+      "p_align": 0.99
+    },
+    {
+      "word": "Straight ",
+      "success": true,
+      "start_s": 27.57979,
+      "end_s": 27.76596,
+      "p_align": 0.99
+    },
+    {
+      "word": "from ",
+      "success": true,
+      "start_s": 27.80585,
+      "end_s": 27.92553,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 28.00532,
+      "end_s": 28.16489,
+      "p_align": 0.99
+    },
+    {
+      "word": "AI, ",
+      "success": true,
+      "start_s": 28.32447,
+      "end_s": 28.82979,
+      "p_align": 0.99
+    },
+    {
+      "word": "my ",
+      "success": true,
+      "start_s": 28.85638,
+      "end_s": 28.88298,
+      "p_align": 0.99
+    },
+    {
+      "word": "new ",
+      "success": true,
+      "start_s": 28.98936,
+      "end_s": 29.20213,
+      "p_align": 0.99
+    },
+    {
+      "word": "lyrical ",
+      "success": true,
+      "start_s": 29.25,
+      "end_s": 29.60106,
+      "p_align": 0.99
+    },
+    {
+      "word": "bent.\n\n",
+      "success": true,
+      "start_s": 29.7008,
+      "end_s": 30.2234,
+      "p_align": 0.99
+    },
+    {
+      "word": "Gemini ",
+      "success": true,
+      "start_s": 30.25532,
+      "end_s": 30.6383,
+      "p_align": 0.99
+    },
+    {
+      "word": "Flash ",
+      "success": true,
+      "start_s": 30.68617,
+      "end_s": 30.87766,
+      "p_align": 0.99
+    },
+    {
+      "word": "flow, ",
+      "success": true,
+      "start_s": 30.95745,
+      "end_s": 31.22872,
+      "p_align": 0.99
+    },
+    {
+      "word": "yeah, ",
+      "success": true,
+      "start_s": 31.26064,
+      "end_s": 31.41622,
+      "p_align": 0.99
+    },
+    {
+      "word": "you ",
+      "success": true,
+      "start_s": 31.47606,
+      "end_s": 31.59574,
+      "p_align": 0.99
+    },
+    {
+      "word": "heard ",
+      "success": true,
+      "start_s": 31.61569,
+      "end_s": 31.75532,
+      "p_align": 0.99
+    },
+    {
+      "word": "what ",
+      "success": true,
+      "start_s": 31.77527,
+      "end_s": 31.83511,
+      "p_align": 0.99
+    },
+    {
+      "word": "I ",
+      "success": true,
+      "start_s": 31.99468,
+      "end_s": 31.99468,
+      "p_align": 0.99
+    },
+    {
+      "word": "said,\n",
+      "success": true,
+      "start_s": 32.09441,
+      "end_s": 32.58739,
+      "p_align": 0.99
+    },
+    {
+      "word": "Making ",
+      "success": true,
+      "start_s": 32.62158,
+      "end_s": 32.79255,
+      "p_align": 0.99
+    },
+    {
+      "word": "tracks ",
+      "success": true,
+      "start_s": 32.83245,
+      "end_s": 33.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 33.05851,
+      "end_s": 33.1117,
+      "p_align": 0.99
+    },
+    {
+      "word": "zero ",
+      "success": true,
+      "start_s": 33.19149,
+      "end_s": 33.43085,
+      "p_align": 0.99
+    },
+    {
+      "word": "dough, ",
+      "success": true,
+      "start_s": 33.49468,
+      "end_s": 33.78191,
+      "p_align": 0.99
+    },
+    {
+      "word": "filling ",
+      "success": true,
+      "start_s": 33.81383,
+      "end_s": 34.06915,
+      "p_align": 0.99
+    },
+    {
+      "word": "ears ",
+      "success": true,
+      "start_s": 34.14894,
+      "end_s": 34.3883,
+      "p_align": 0.99
+    },
+    {
+      "word": "instead.\n",
+      "success": true,
+      "start_s": 34.41109,
+      "end_s": 34.56383,
+      "p_align": 0.99
+    },
+    {
+      "word": "Australian ",
+      "success": true,
+      "start_s": 34.57979,
+      "end_s": 35.66489,
+      "p_align": 0.99
+    },
+    {
+      "word": "HipHop, ",
+      "success": true,
+      "start_s": 35.71809,
+      "end_s": 36.23936,
+      "p_align": 0.99
+    },
+    {
+      "word": "from ",
+      "success": true,
+      "start_s": 36.25532,
+      "end_s": 36.30319,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 36.40957,
+      "end_s": 36.8617,
+      "p_align": 0.99
+    },
+    {
+      "word": "land ",
+      "success": true,
+      "start_s": 36.9016,
+      "end_s": 37.02128,
+      "p_align": 0.99
+    },
+    {
+      "word": "down ",
+      "success": true,
+      "start_s": 37.10106,
+      "end_s": 37.34043,
+      "p_align": 0.99
+    },
+    {
+      "word": "under,\n",
+      "success": true,
+      "start_s": 37.42021,
+      "end_s": 37.81915,
+      "p_align": 0.99
+    },
+    {
+      "word": "AI-powered ",
+      "success": true,
+      "start_s": 37.89894,
+      "end_s": 38.53723,
+      "p_align": 0.99
+    },
+    {
+      "word": "thunder, ",
+      "success": true,
+      "start_s": 38.60562,
+      "end_s": 39.12234,
+      "p_align": 0.99
+    },
+    {
+      "word": "no ",
+      "success": true,
+      "start_s": 39.22872,
+      "end_s": 39.33511,
+      "p_align": 0.99
+    },
+    {
+      "word": "creative ",
+      "success": true,
+      "start_s": 39.44149,
+      "end_s": 39.81383,
+      "p_align": 0.99
+    },
+    {
+      "word": "blunder.\n",
+      "success": true,
+      "start_s": 39.85372,
+      "end_s": 40.42021,
+      "p_align": 0.99
+    },
+    {
+      "word": "Just ",
+      "success": true,
+      "start_s": 40.46809,
+      "end_s": 40.6117,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 40.77128,
+      "end_s": 40.77128,
+      "p_align": 0.99
+    },
+    {
+      "word": "few ",
+      "success": true,
+      "start_s": 40.85106,
+      "end_s": 41.01064,
+      "p_align": 0.99
+    },
+    {
+      "word": "clicks, ",
+      "success": true,
+      "start_s": 41.03723,
+      "end_s": 41.36968,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 41.40957,
+      "end_s": 41.48936,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 41.54255,
+      "end_s": 41.64894,
+      "p_align": 0.99
+    },
+    {
+      "word": "magic ",
+      "success": true,
+      "start_s": 41.72872,
+      "end_s": 42.04787,
+      "p_align": 0.99
+    },
+    {
+      "word": "unfolds,\n",
+      "success": true,
+      "start_s": 42.12766,
+      "end_s": 42.98537,
+      "p_align": 0.99
+    },
+    {
+      "word": "New ",
+      "success": true,
+      "start_s": 43.04521,
+      "end_s": 43.16489,
+      "p_align": 0.99
+    },
+    {
+      "word": "stories ",
+      "success": true,
+      "start_s": 43.22188,
+      "end_s": 43.56383,
+      "p_align": 0.99
+    },
+    {
+      "word": "told, ",
+      "success": true,
+      "start_s": 43.64362,
+      "end_s": 43.93617,
+      "p_align": 0.99
+    },
+    {
+      "word": "as ",
+      "success": true,
+      "start_s": 43.98936,
+      "end_s": 44.04255,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 44.09574,
+      "end_s": 44.20213,
+      "p_align": 0.99
+    },
+    {
+      "word": "rhythm ",
+      "success": true,
+      "start_s": 44.29521,
+      "end_s": 44.76064,
+      "p_align": 0.99
+    },
+    {
+      "word": "controls.\n\n",
+      "success": true,
+      "start_s": 44.78343,
+      "end_s": 50.26596,
+      "p_align": 0.99
+    },
+    {
+      "word": "No ",
+      "success": true,
+      "start_s": 50.30585,
+      "end_s": 50.34574,
+      "p_align": 0.99
+    },
+    {
+      "word": "more ",
+      "success": true,
+      "start_s": 50.44548,
+      "end_s": 50.82447,
+      "p_align": 0.99
+    },
+    {
+      "word": "late ",
+      "success": true,
+      "start_s": 50.88431,
+      "end_s": 51.06383,
+      "p_align": 0.99
+    },
+    {
+      "word": "nights, ",
+      "success": true,
+      "start_s": 51.11702,
+      "end_s": 51.43617,
+      "p_align": 0.99
+    },
+    {
+      "word": "no ",
+      "success": true,
+      "start_s": 51.48936,
+      "end_s": 51.54255,
+      "p_align": 0.99
+    },
+    {
+      "word": "more ",
+      "success": true,
+      "start_s": 51.58245,
+      "end_s": 51.70213,
+      "p_align": 0.99
+    },
+    {
+      "word": "hunting ",
+      "success": true,
+      "start_s": 51.75532,
+      "end_s": 52.02128,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 52.07447,
+      "end_s": 52.18085,
+      "p_align": 0.99
+    },
+    {
+      "word": "loops,\n",
+      "success": true,
+      "start_s": 52.26064,
+      "end_s": 52.69149,
+      "p_align": 0.99
+    },
+    {
+      "word": "Just ",
+      "success": true,
+      "start_s": 52.7234,
+      "end_s": 52.81915,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 52.97872,
+      "end_s": 52.97872,
+      "p_align": 0.99
+    },
+    {
+      "word": "prompt ",
+      "success": true,
+      "start_s": 53.01862,
+      "end_s": 53.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 53.35106,
+      "end_s": 53.45745,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 53.61702,
+      "end_s": 53.61702,
+      "p_align": 0.99
+    },
+    {
+      "word": "vision, ",
+      "success": true,
+      "start_s": 53.67021,
+      "end_s": 53.96809,
+      "p_align": 0.99
+    },
+    {
+      "word": "busting ",
+      "success": true,
+      "start_s": 54,
+      "end_s": 54.33511,
+      "p_align": 0.99
+    },
+    {
+      "word": "out ",
+      "success": true,
+      "start_s": 54.3883,
+      "end_s": 54.49468,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 54.57447,
+      "end_s": 54.73404,
+      "p_align": 0.99
+    },
+    {
+      "word": "scoops.\n",
+      "success": true,
+      "start_s": 54.76064,
+      "end_s": 55.16489,
+      "p_align": 0.99
+    },
+    {
+      "word": "Told ",
+      "success": true,
+      "start_s": 55.19681,
+      "end_s": 55.29255,
+      "p_align": 0.99
+    },
+    {
+      "word": "it \"",
+      "success": true,
+      "start_s": 55.41223,
+      "end_s": 55.57181,
+      "p_align": 0.99
+    },
+    {
+      "word": "Aussie ",
+      "success": true,
+      "start_s": 55.6117,
+      "end_s": 55.85106,
+      "p_align": 0.99
+    },
+    {
+      "word": "vibe,\" \"",
+      "success": true,
+      "start_s": 55.93085,
+      "end_s": 56.2728,
+      "p_align": 0.99
+    },
+    {
+      "word": "boom ",
+      "success": true,
+      "start_s": 56.30699,
+      "end_s": 56.40957,
+      "p_align": 0.99
+    },
+    {
+      "word": "bap,\" \"",
+      "success": true,
+      "start_s": 56.44947,
+      "end_s": 56.8655,
+      "p_align": 0.99
+    },
+    {
+      "word": "deep ",
+      "success": true,
+      "start_s": 56.91109,
+      "end_s": 57.04787,
+      "p_align": 0.99
+    },
+    {
+      "word": "bass ",
+      "success": true,
+      "start_s": 57.12766,
+      "end_s": 57.36702,
+      "p_align": 0.99
+    },
+    {
+      "word": "line,\"\n",
+      "success": true,
+      "start_s": 57.46676,
+      "end_s": 57.96543,
+      "p_align": 0.99
+    },
+    {
+      "word": "It ",
+      "success": true,
+      "start_s": 58.02527,
+      "end_s": 58.08511,
+      "p_align": 0.99
+    },
+    {
+      "word": "cooked ",
+      "success": true,
+      "start_s": 58.125,
+      "end_s": 58.32447,
+      "p_align": 0.99
+    },
+    {
+      "word": "up ",
+      "success": true,
+      "start_s": 58.40426,
+      "end_s": 58.48404,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 58.53723,
+      "end_s": 58.64362,
+      "p_align": 0.99
+    },
+    {
+      "word": "rhythm, ",
+      "success": true,
+      "start_s": 58.7367,
+      "end_s": 59.29521,
+      "p_align": 0.99
+    },
+    {
+      "word": "truly ",
+      "success": true,
+      "start_s": 59.3883,
+      "end_s": 59.76064,
+      "p_align": 0.99
+    },
+    {
+      "word": "divine.\n",
+      "success": true,
+      "start_s": 59.82713,
+      "end_s": 60.21941,
+      "p_align": 0.99
+    },
+    {
+      "word": "Female ",
+      "success": true,
+      "start_s": 60.27926,
+      "end_s": 60.6383,
+      "p_align": 0.99
+    },
+    {
+      "word": "or ",
+      "success": true,
+      "start_s": 60.71809,
+      "end_s": 60.79787,
+      "p_align": 0.99
+    },
+    {
+      "word": "male ",
+      "success": true,
+      "start_s": 60.83777,
+      "end_s": 61.11702,
+      "p_align": 0.99
+    },
+    {
+      "word": "vocal? ",
+      "success": true,
+      "start_s": 61.19681,
+      "end_s": 61.59574,
+      "p_align": 0.99
+    },
+    {
+      "word": "Nah, ",
+      "success": true,
+      "start_s": 61.67553,
+      "end_s": 61.85106,
+      "p_align": 0.99
+    },
+    {
+      "word": "gave ",
+      "success": true,
+      "start_s": 61.86702,
+      "end_s": 61.91489,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 61.99468,
+      "end_s": 62.07447,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 62.23404,
+      "end_s": 62.23404,
+      "p_align": 0.99
+    },
+    {
+      "word": "choice,\n",
+      "success": true,
+      "start_s": 62.28723,
+      "end_s": 62.60106,
+      "p_align": 0.99
+    },
+    {
+      "word": "Said \"",
+      "success": true,
+      "start_s": 62.64894,
+      "end_s": 62.81915,
+      "p_align": 0.99
+    },
+    {
+      "word": "Male ",
+      "success": true,
+      "start_s": 62.84574,
+      "end_s": 63.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "only, ",
+      "success": true,
+      "start_s": 63.1117,
+      "end_s": 63.43085,
+      "p_align": 0.99
+    },
+    {
+      "word": "thanks,\" ",
+      "success": true,
+      "start_s": 63.51064,
+      "end_s": 63.98936,
+      "p_align": 0.99
+    },
+    {
+      "word": "amplifying ",
+      "success": true,
+      "start_s": 64.02926,
+      "end_s": 64.62766,
+      "p_align": 0.99
+    },
+    {
+      "word": "my ",
+      "success": true,
+      "start_s": 64.70745,
+      "end_s": 64.78723,
+      "p_align": 0.99
+    },
+    {
+      "word": "voice.\n",
+      "success": true,
+      "start_s": 64.86702,
+      "end_s": 65.22606,
+      "p_align": 0.99
+    },
+    {
+      "word": "Wrote ",
+      "success": true,
+      "start_s": 65.26596,
+      "end_s": 65.42553,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 65.45213,
+      "end_s": 65.50532,
+      "p_align": 0.99
+    },
+    {
+      "word": "words ",
+      "success": true,
+      "start_s": 65.56915,
+      "end_s": 65.82447,
+      "p_align": 0.99
+    },
+    {
+      "word": "out, ",
+      "success": true,
+      "start_s": 65.93085,
+      "end_s": 66.88165,
+      "p_align": 0.99
+    },
+    {
+      "word": "structured ",
+      "success": true,
+      "start_s": 66.9016,
+      "end_s": 67.34043,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 67.46011,
+      "end_s": 67.57979,
+      "p_align": 0.99
+    },
+    {
+      "word": "clean,\n",
+      "success": true,
+      "start_s": 67.65957,
+      "end_s": 67.99867,
+      "p_align": 0.99
+    },
+    {
+      "word": "The ",
+      "success": true,
+      "start_s": 68.01862,
+      "end_s": 68.05851,
+      "p_align": 0.99
+    },
+    {
+      "word": "AI ",
+      "success": true,
+      "start_s": 68.21809,
+      "end_s": 68.37766,
+      "p_align": 0.99
+    },
+    {
+      "word": "stitched ",
+      "success": true,
+      "start_s": 68.41755,
+      "end_s": 68.69681,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 68.7766,
+      "end_s": 68.85638,
+      "p_align": 0.99
+    },
+    {
+      "word": "up, ",
+      "success": true,
+      "start_s": 68.97606,
+      "end_s": 69.25532,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 69.33511,
+      "end_s": 69.33511,
+      "p_align": 0.99
+    },
+    {
+      "word": "musical ",
+      "success": true,
+      "start_s": 69.39894,
+      "end_s": 69.9734,
+      "p_align": 0.99
+    },
+    {
+      "word": "machine.\n\n",
+      "success": true,
+      "start_s": 70.019,
+      "end_s": 70.42021,
+      "p_align": 0.99
+    },
+    {
+      "word": "Gemini ",
+      "success": true,
+      "start_s": 70.48404,
+      "end_s": 70.93085,
+      "p_align": 0.99
+    },
+    {
+      "word": "Flash ",
+      "success": true,
+      "start_s": 70.99468,
+      "end_s": 71.25,
+      "p_align": 0.99
+    },
+    {
+      "word": "flow, ",
+      "success": true,
+      "start_s": 71.30984,
+      "end_s": 71.53723,
+      "p_align": 0.99
+    },
+    {
+      "word": "yeah, ",
+      "success": true,
+      "start_s": 71.58511,
+      "end_s": 71.76862,
+      "p_align": 0.99
+    },
+    {
+      "word": "you ",
+      "success": true,
+      "start_s": 71.80851,
+      "end_s": 71.8883,
+      "p_align": 0.99
+    },
+    {
+      "word": "heard ",
+      "success": true,
+      "start_s": 71.92021,
+      "end_s": 72.04787,
+      "p_align": 0.99
+    },
+    {
+      "word": "what ",
+      "success": true,
+      "start_s": 72.08777,
+      "end_s": 72.20745,
+      "p_align": 0.99
+    },
+    {
+      "word": "I ",
+      "success": true,
+      "start_s": 72.36702,
+      "end_s": 72.36702,
+      "p_align": 0.99
+    },
+    {
+      "word": "said,\n",
+      "success": true,
+      "start_s": 72.46676,
+      "end_s": 72.81155,
+      "p_align": 0.99
+    },
+    {
+      "word": "Making ",
+      "success": true,
+      "start_s": 72.85714,
+      "end_s": 73.08511,
+      "p_align": 0.99
+    },
+    {
+      "word": "tracks ",
+      "success": true,
+      "start_s": 73.125,
+      "end_s": 73.32447,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 73.37766,
+      "end_s": 73.48404,
+      "p_align": 0.99
+    },
+    {
+      "word": "zero ",
+      "success": true,
+      "start_s": 73.56383,
+      "end_s": 73.80319,
+      "p_align": 0.99
+    },
+    {
+      "word": "dough, ",
+      "success": true,
+      "start_s": 73.85106,
+      "end_s": 74.07447,
+      "p_align": 0.99
+    },
+    {
+      "word": "filling ",
+      "success": true,
+      "start_s": 74.10638,
+      "end_s": 74.3617,
+      "p_align": 0.99
+    },
+    {
+      "word": "ears ",
+      "success": true,
+      "start_s": 74.46144,
+      "end_s": 74.84043,
+      "p_align": 0.99
+    },
+    {
+      "word": "instead.\n",
+      "success": true,
+      "start_s": 74.88602,
+      "end_s": 75.23936,
+      "p_align": 0.99
+    },
+    {
+      "word": "Australian ",
+      "success": true,
+      "start_s": 75.31915,
+      "end_s": 75.95745,
+      "p_align": 0.99
+    },
+    {
+      "word": "HipHop, ",
+      "success": true,
+      "start_s": 76.06383,
+      "end_s": 76.62766,
+      "p_align": 0.99
+    },
+    {
+      "word": "from ",
+      "success": true,
+      "start_s": 76.65957,
+      "end_s": 76.75532,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 76.80851,
+      "end_s": 76.91489,
+      "p_align": 0.99
+    },
+    {
+      "word": "land ",
+      "success": true,
+      "start_s": 76.99468,
+      "end_s": 77.23404,
+      "p_align": 0.99
+    },
+    {
+      "word": "down ",
+      "success": true,
+      "start_s": 77.31383,
+      "end_s": 77.55319,
+      "p_align": 0.99
+    },
+    {
+      "word": "under,\n",
+      "success": true,
+      "start_s": 77.64894,
+      "end_s": 78.1117,
+      "p_align": 0.99
+    },
+    {
+      "word": "AI-powered ",
+      "success": true,
+      "start_s": 78.19149,
+      "end_s": 78.82979,
+      "p_align": 0.99
+    },
+    {
+      "word": "thunder, ",
+      "success": true,
+      "start_s": 78.89818,
+      "end_s": 79.3883,
+      "p_align": 0.99
+    },
+    {
+      "word": "no ",
+      "success": true,
+      "start_s": 79.46809,
+      "end_s": 79.54787,
+      "p_align": 0.99
+    },
+    {
+      "word": "creative ",
+      "success": true,
+      "start_s": 79.65426,
+      "end_s": 80.0266,
+      "p_align": 0.99
+    },
+    {
+      "word": "blunder.\n",
+      "success": true,
+      "start_s": 80.06649,
+      "end_s": 80.69681,
+      "p_align": 0.99
+    },
+    {
+      "word": "Just ",
+      "success": true,
+      "start_s": 80.72872,
+      "end_s": 80.82447,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 80.98404,
+      "end_s": 80.98404,
+      "p_align": 0.99
+    },
+    {
+      "word": "few ",
+      "success": true,
+      "start_s": 81.09043,
+      "end_s": 81.30319,
+      "p_align": 0.99
+    },
+    {
+      "word": "clicks, ",
+      "success": true,
+      "start_s": 81.32979,
+      "end_s": 81.66223,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 81.70213,
+      "end_s": 81.78191,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 81.83511,
+      "end_s": 81.94149,
+      "p_align": 0.99
+    },
+    {
+      "word": "magic ",
+      "success": true,
+      "start_s": 82.02128,
+      "end_s": 82.34043,
+      "p_align": 0.99
+    },
+    {
+      "word": "unfolds,\n",
+      "success": true,
+      "start_s": 82.42021,
+      "end_s": 83.21809,
+      "p_align": 0.99
+    },
+    {
+      "word": "New ",
+      "success": true,
+      "start_s": 83.29787,
+      "end_s": 83.45745,
+      "p_align": 0.99
+    },
+    {
+      "word": "stories ",
+      "success": true,
+      "start_s": 83.51444,
+      "end_s": 83.85638,
+      "p_align": 0.99
+    },
+    {
+      "word": "told, ",
+      "success": true,
+      "start_s": 83.91622,
+      "end_s": 84.17553,
+      "p_align": 0.99
+    },
+    {
+      "word": "as ",
+      "success": true,
+      "start_s": 84.25532,
+      "end_s": 84.33511,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 84.3617,
+      "end_s": 84.41489,
+      "p_align": 0.99
+    },
+    {
+      "word": "rhythm ",
+      "success": true,
+      "start_s": 84.50798,
+      "end_s": 84.9734,
+      "p_align": 0.99
+    },
+    {
+      "word": "controls.\n\n",
+      "success": true,
+      "start_s": 84.9848,
+      "end_s": 85.34574,
+      "p_align": 0.99
+    },
+    {
+      "word": "Some ",
+      "success": true,
+      "start_s": 85.45213,
+      "end_s": 91.03723,
+      "p_align": 0.99
+    },
+    {
+      "word": "call ",
+      "success": true,
+      "start_s": 91.05718,
+      "end_s": 91.11702,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 91.19681,
+      "end_s": 91.2766,
+      "p_align": 0.99
+    },
+    {
+      "word": "cheating, ",
+      "success": true,
+      "start_s": 91.32979,
+      "end_s": 91.70745,
+      "p_align": 0.99
+    },
+    {
+      "word": "some ",
+      "success": true,
+      "start_s": 91.73936,
+      "end_s": 91.83511,
+      "p_align": 0.99
+    },
+    {
+      "word": "call ",
+      "success": true,
+      "start_s": 91.85505,
+      "end_s": 91.91489,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 92.03457,
+      "end_s": 92.15426,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 92.20745,
+      "end_s": 92.31383,
+      "p_align": 0.99
+    },
+    {
+      "word": "future's ",
+      "success": true,
+      "start_s": 92.35372,
+      "end_s": 92.71277,
+      "p_align": 0.99
+    },
+    {
+      "word": "call,\n",
+      "success": true,
+      "start_s": 92.79255,
+      "end_s": 92.95213,
+      "p_align": 0.99
+    },
+    {
+      "word": "I ",
+      "success": true,
+      "start_s": 93.03191,
+      "end_s": 93.03191,
+      "p_align": 0.99
+    },
+    {
+      "word": "just ",
+      "success": true,
+      "start_s": 93.07181,
+      "end_s": 93.27128,
+      "p_align": 0.99
+    },
+    {
+      "word": "call ",
+      "success": true,
+      "start_s": 93.35106,
+      "end_s": 93.51064,
+      "p_align": 0.99
+    },
+    {
+      "word": "it ",
+      "success": true,
+      "start_s": 93.59043,
+      "end_s": 93.67021,
+      "p_align": 0.99
+    },
+    {
+      "word": "smart, ",
+      "success": true,
+      "start_s": 93.75,
+      "end_s": 94.10904,
+      "p_align": 0.99
+    },
+    {
+      "word": "standing ",
+      "success": true,
+      "start_s": 94.14894,
+      "end_s": 94.3883,
+      "p_align": 0.99
+    },
+    {
+      "word": "ten ",
+      "success": true,
+      "start_s": 94.54787,
+      "end_s": 94.62766,
+      "p_align": 0.99
+    },
+    {
+      "word": "feet ",
+      "success": true,
+      "start_s": 94.70745,
+      "end_s": 94.94681,
+      "p_align": 0.99
+    },
+    {
+      "word": "tall.\n",
+      "success": true,
+      "start_s": 95.0266,
+      "end_s": 95.20612,
+      "p_align": 0.99
+    },
+    {
+      "word": "The ",
+      "success": true,
+      "start_s": 95.22606,
+      "end_s": 95.26596,
+      "p_align": 0.99
+    },
+    {
+      "word": "tech ",
+      "success": true,
+      "start_s": 95.34574,
+      "end_s": 95.58511,
+      "p_align": 0.99
+    },
+    {
+      "word": "is ",
+      "success": true,
+      "start_s": 95.66489,
+      "end_s": 95.74468,
+      "p_align": 0.99
+    },
+    {
+      "word": "evolving, ",
+      "success": true,
+      "start_s": 95.82447,
+      "end_s": 96.10372,
+      "p_align": 0.99
+    },
+    {
+      "word": "pushing ",
+      "success": true,
+      "start_s": 96.14362,
+      "end_s": 97.18085,
+      "p_align": 0.99
+    },
+    {
+      "word": "boundaries ",
+      "success": true,
+      "start_s": 97.21277,
+      "end_s": 97.73936,
+      "p_align": 0.99
+    },
+    {
+      "word": "far,\n",
+      "success": true,
+      "start_s": 97.81915,
+      "end_s": 98.01064,
+      "p_align": 0.99
+    },
+    {
+      "word": "From ",
+      "success": true,
+      "start_s": 98.04255,
+      "end_s": 98.1383,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 98.29787,
+      "end_s": 98.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "text ",
+      "success": true,
+      "start_s": 98.37766,
+      "end_s": 98.61702,
+      "p_align": 0.99
+    },
+    {
+      "word": "box ",
+      "success": true,
+      "start_s": 98.7234,
+      "end_s": 98.93617,
+      "p_align": 0.99
+    },
+    {
+      "word": "to ",
+      "success": true,
+      "start_s": 99.01596,
+      "end_s": 99.09574,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 99.25532,
+      "end_s": 99.25532,
+      "p_align": 0.99
+    },
+    {
+      "word": "track, ",
+      "success": true,
+      "start_s": 99.28723,
+      "end_s": 99.49468,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 99.57447,
+      "end_s": 99.57447,
+      "p_align": 0.99
+    },
+    {
+      "word": "brand ",
+      "success": true,
+      "start_s": 99.60638,
+      "end_s": 99.73404,
+      "p_align": 0.99
+    },
+    {
+      "word": "new ",
+      "success": true,
+      "start_s": 99.78723,
+      "end_s": 99.89362,
+      "p_align": 0.99
+    },
+    {
+      "word": "shining ",
+      "success": true,
+      "start_s": 99.93921,
+      "end_s": 100.21277,
+      "p_align": 0.99
+    },
+    {
+      "word": "star.\n",
+      "success": true,
+      "start_s": 100.29255,
+      "end_s": 100.58511,
+      "p_align": 0.99
+    },
+    {
+      "word": "So ",
+      "success": true,
+      "start_s": 100.6383,
+      "end_s": 100.69149,
+      "p_align": 0.99
+    },
+    {
+      "word": "when ",
+      "success": true,
+      "start_s": 100.73138,
+      "end_s": 100.85106,
+      "p_align": 0.99
+    },
+    {
+      "word": "you ",
+      "success": true,
+      "start_s": 100.93085,
+      "end_s": 101.09043,
+      "p_align": 0.99
+    },
+    {
+      "word": "hear ",
+      "success": true,
+      "start_s": 101.15027,
+      "end_s": 101.32979,
+      "p_align": 0.99
+    },
+    {
+      "word": "this ",
+      "success": true,
+      "start_s": 101.38963,
+      "end_s": 101.56915,
+      "p_align": 0.99
+    },
+    {
+      "word": "groove, ",
+      "success": true,
+      "start_s": 101.63564,
+      "end_s": 102.02128,
+      "p_align": 0.99
+    },
+    {
+      "word": "so ",
+      "success": true,
+      "start_s": 102.07447,
+      "end_s": 102.12766,
+      "p_align": 0.99
+    },
+    {
+      "word": "fresh ",
+      "success": true,
+      "start_s": 102.17553,
+      "end_s": 102.36702,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 102.44681,
+      "end_s": 102.60638,
+      "p_align": 0.99
+    },
+    {
+      "word": "so ",
+      "success": true,
+      "start_s": 102.68617,
+      "end_s": 102.76596,
+      "p_align": 0.99
+    },
+    {
+      "word": "clean,\n",
+      "success": true,
+      "start_s": 102.8617,
+      "end_s": 103.36879,
+      "p_align": 0.99
+    },
+    {
+      "word": "Remember ",
+      "success": true,
+      "start_s": 103.41312,
+      "end_s": 103.7234,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 103.7766,
+      "end_s": 103.88298,
+      "p_align": 0.99
+    },
+    {
+      "word": "engine, ",
+      "success": true,
+      "start_s": 103.97606,
+      "end_s": 104.48138,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 104.52128,
+      "end_s": 104.60106,
+      "p_align": 0.99
+    },
+    {
+      "word": "generative ",
+      "success": true,
+      "start_s": 104.66489,
+      "end_s": 105.23936,
+      "p_align": 0.99
+    },
+    {
+      "word": "scene.\n\n",
+      "success": true,
+      "start_s": 105.27926,
+      "end_s": 105.73404,
+      "p_align": 0.99
+    },
+    {
+      "word": "Gemini ",
+      "success": true,
+      "start_s": 105.78191,
+      "end_s": 106.19681,
+      "p_align": 0.99
+    },
+    {
+      "word": "Flash ",
+      "success": true,
+      "start_s": 106.26064,
+      "end_s": 106.51596,
+      "p_align": 0.99
+    },
+    {
+      "word": "flow, ",
+      "success": true,
+      "start_s": 106.5758,
+      "end_s": 106.78723,
+      "p_align": 0.99
+    },
+    {
+      "word": "yeah, ",
+      "success": true,
+      "start_s": 106.81915,
+      "end_s": 106.97473,
+      "p_align": 0.99
+    },
+    {
+      "word": "you ",
+      "success": true,
+      "start_s": 107.03457,
+      "end_s": 107.15426,
+      "p_align": 0.99
+    },
+    {
+      "word": "heard ",
+      "success": true,
+      "start_s": 107.18617,
+      "end_s": 107.31383,
+      "p_align": 0.99
+    },
+    {
+      "word": "what ",
+      "success": true,
+      "start_s": 107.35372,
+      "end_s": 107.4734,
+      "p_align": 0.99
+    },
+    {
+      "word": "I ",
+      "success": true,
+      "start_s": 107.63298,
+      "end_s": 107.63298,
+      "p_align": 0.99
+    },
+    {
+      "word": "said,\n",
+      "success": true,
+      "start_s": 107.73271,
+      "end_s": 108.06611,
+      "p_align": 0.99
+    },
+    {
+      "word": "Making ",
+      "success": true,
+      "start_s": 108.1003,
+      "end_s": 108.27128,
+      "p_align": 0.99
+    },
+    {
+      "word": "tracks ",
+      "success": true,
+      "start_s": 108.31117,
+      "end_s": 108.51064,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 108.56383,
+      "end_s": 108.67021,
+      "p_align": 0.99
+    },
+    {
+      "word": "zero ",
+      "success": true,
+      "start_s": 108.75,
+      "end_s": 108.98936,
+      "p_align": 0.99
+    },
+    {
+      "word": "dough, ",
+      "success": true,
+      "start_s": 109.05319,
+      "end_s": 109.34043,
+      "p_align": 0.99
+    },
+    {
+      "word": "filling ",
+      "success": true,
+      "start_s": 109.37234,
+      "end_s": 109.62766,
+      "p_align": 0.99
+    },
+    {
+      "word": "ears ",
+      "success": true,
+      "start_s": 109.72739,
+      "end_s": 110.10638,
+      "p_align": 0.99
+    },
+    {
+      "word": "instead.\n",
+      "success": true,
+      "start_s": 110.14058,
+      "end_s": 110.42553,
+      "p_align": 0.99
+    },
+    {
+      "word": "Australian ",
+      "success": true,
+      "start_s": 110.50532,
+      "end_s": 111.2234,
+      "p_align": 0.99
+    },
+    {
+      "word": "HipHop, ",
+      "success": true,
+      "start_s": 111.30319,
+      "end_s": 111.81383,
+      "p_align": 0.99
+    },
+    {
+      "word": "from ",
+      "success": true,
+      "start_s": 111.84574,
+      "end_s": 111.94149,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 112.02128,
+      "end_s": 112.18085,
+      "p_align": 0.99
+    },
+    {
+      "word": "land ",
+      "success": true,
+      "start_s": 112.24069,
+      "end_s": 112.42021,
+      "p_align": 0.99
+    },
+    {
+      "word": "down ",
+      "success": true,
+      "start_s": 112.5,
+      "end_s": 112.73936,
+      "p_align": 0.99
+    },
+    {
+      "word": "under,\n",
+      "success": true,
+      "start_s": 112.83511,
+      "end_s": 113.29787,
+      "p_align": 0.99
+    },
+    {
+      "word": "AI-powered ",
+      "success": true,
+      "start_s": 113.37766,
+      "end_s": 114.01596,
+      "p_align": 0.99
+    },
+    {
+      "word": "thunder, ",
+      "success": true,
+      "start_s": 114.08435,
+      "end_s": 114.60106,
+      "p_align": 0.99
+    },
+    {
+      "word": "no ",
+      "success": true,
+      "start_s": 114.70745,
+      "end_s": 114.81383,
+      "p_align": 0.99
+    },
+    {
+      "word": "creative ",
+      "success": true,
+      "start_s": 114.92021,
+      "end_s": 115.29255,
+      "p_align": 0.99
+    },
+    {
+      "word": "blunder.\n",
+      "success": true,
+      "start_s": 115.33245,
+      "end_s": 115.89894,
+      "p_align": 0.99
+    },
+    {
+      "word": "Just ",
+      "success": true,
+      "start_s": 115.94681,
+      "end_s": 116.09043,
+      "p_align": 0.99
+    },
+    {
+      "word": "a ",
+      "success": true,
+      "start_s": 116.25,
+      "end_s": 116.25,
+      "p_align": 0.99
+    },
+    {
+      "word": "few ",
+      "success": true,
+      "start_s": 116.32979,
+      "end_s": 116.48936,
+      "p_align": 0.99
+    },
+    {
+      "word": "clicks, ",
+      "success": true,
+      "start_s": 116.51596,
+      "end_s": 116.8484,
+      "p_align": 0.99
+    },
+    {
+      "word": "and ",
+      "success": true,
+      "start_s": 116.8883,
+      "end_s": 116.96809,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 117.02128,
+      "end_s": 117.12766,
+      "p_align": 0.99
+    },
+    {
+      "word": "magic ",
+      "success": true,
+      "start_s": 117.20745,
+      "end_s": 117.5266,
+      "p_align": 0.99
+    },
+    {
+      "word": "unfolds,\n",
+      "success": true,
+      "start_s": 117.60638,
+      "end_s": 118.4641,
+      "p_align": 0.99
+    },
+    {
+      "word": "New ",
+      "success": true,
+      "start_s": 118.52394,
+      "end_s": 118.64362,
+      "p_align": 0.99
+    },
+    {
+      "word": "stories ",
+      "success": true,
+      "start_s": 118.70061,
+      "end_s": 119.04255,
+      "p_align": 0.99
+    },
+    {
+      "word": "told, ",
+      "success": true,
+      "start_s": 119.12234,
+      "end_s": 119.41489,
+      "p_align": 0.99
+    },
+    {
+      "word": "as ",
+      "success": true,
+      "start_s": 119.46809,
+      "end_s": 119.52128,
+      "p_align": 0.99
+    },
+    {
+      "word": "the ",
+      "success": true,
+      "start_s": 119.57447,
+      "end_s": 119.68085,
+      "p_align": 0.99
+    },
+    {
+      "word": "rhythm ",
+      "success": true,
+      "start_s": 119.77394,
+      "end_s": 120.23936,
+      "p_align": 0.99
+    },
+    {
+      "word": "controls.\n\n",
+      "success": true,
+      "start_s": 120.25076,
+      "end_s": 120.90426,
+      "p_align": 0.99
+    },
+    {
+      "word": "Yeah... ",
+      "success": true,
+      "start_s": 120.99734,
+      "end_s": 123.71011,
+      "p_align": 0.99
+    },
+    {
+      "word": "for ",
+      "success": true,
+      "start_s": 123.80319,
+      "end_s": 124.54787,
+      "p_align": 0.99
+    },
+    {
+      "word": "free, ",
+      "success": true,
+      "start_s": 124.60771,
+      "end_s": 124.88298,
+      "p_align": 0.99
+    },
+    {
+      "word": "mate.\n",
+      "success": true,
+      "start_s": 124.97872,
+      "end_s": 125.72473,
+      "p_align": 0.99
+    },
+    {
+      "word": "Gemini ",
+      "success": true,
+      "start_s": 125.78457,
+      "end_s": 126.06383,
+      "p_align": 0.99
+    },
+    {
+      "word": "Flash...\n",
+      "success": true,
+      "start_s": 126.15957,
+      "end_s": 129.67021,
+      "p_align": 0.99
+    },
+    {
+      "word": "Suno, ",
+      "success": true,
+      "start_s": 129.70213,
+      "end_s": 129.95346,
+      "p_align": 0.99
+    },
+    {
+      "word": "you ",
+      "success": true,
+      "start_s": 130.0133,
+      "end_s": 130.13298,
+      "p_align": 0.99
+    },
+    {
+      "word": "done ",
+      "success": true,
+      "start_s": 130.19282,
+      "end_s": 130.37234,
+      "p_align": 0.99
+    },
+    {
+      "word": "good.\n",
+      "success": true,
+      "start_s": 130.47207,
+      "end_s": 135.13298,
+      "p_align": 0.99
+    },
+    {
+      "word": "Peace ",
+      "success": true,
+      "start_s": 135.18617,
+      "end_s": 135.39894,
+      "p_align": 0.99
+    },
+    {
+      "word": "out.\n\n",
+      "success": true,
+      "start_s": 135.49202,
+      "end_s": 135.95745,
+      "p_align": 0.99
+    }
+  ],
+  "alignedLyrics": [
+    {
+      "text": "Yo, check the mic, one two... yeah, that's the sound.",
+      "start_s": 1.0372340425531914,
+      "end_s": 7.659574468085107,
+      "words": [
+        {
+          "text": "Yo,",
+          "start_s": 1.0372340425531914,
+          "end_s": 1.196808510638298
+        },
+        {
+          "text": " check",
+          "start_s": 2.2340425531914896,
+          "end_s": 2.473404255319149
+        },
+        {
+          "text": " the",
+          "start_s": 2.473404255319149,
+          "end_s": 2.7127659574468086
+        },
+        {
+          "text": " mic,",
+          "start_s": 2.7127659574468086,
+          "end_s": 3.0319148936170213
+        },
+        {
+          "text": " one",
+          "start_s": 4.148936170212766,
+          "end_s": 4.468085106382979
+        },
+        {
+          "text": " two...",
+          "start_s": 4.468085106382979,
+          "end_s": 4.787234042553192
+        },
+        {
+          "text": " yeah,",
+          "start_s": 5.425531914893617,
+          "end_s": 6.0638297872340425
+        },
+        {
+          "text": " that'",
+          "start_s": 6.781914893617022,
+          "end_s": 6.861702127659575
+        },
+        {
+          "text": "s",
+          "start_s": 7.0212765957446805,
+          "end_s": 7.101063829787234
+        },
+        {
+          "text": " the",
+          "start_s": 7.101063829787234,
+          "end_s": 7.180851063829787
+        },
+        {
+          "text": " sound.",
+          "start_s": 7.180851063829787,
+          "end_s": 7.659574468085107
+        }
+      ]
+    },
+    {
+      "text": "Fresh from the digital ground.",
+      "start_s": 7.9787234042553195,
+      "end_s": 9.73404255319149,
+      "words": [
+        {
+          "text": "Fresh",
+          "start_s": 7.9787234042553195,
+          "end_s": 8.297872340425531
+        },
+        {
+          "text": " from",
+          "start_s": 8.297872340425531,
+          "end_s": 8.457446808510639
+        },
+        {
+          "text": " the",
+          "start_s": 8.457446808510639,
+          "end_s": 8.617021276595745
+        },
+        {
+          "text": " dig",
+          "start_s": 8.617021276595745,
+          "end_s": 8.936170212765958
+        },
+        {
+          "text": "ital",
+          "start_s": 8.936170212765958,
+          "end_s": 9.175531914893616
+        },
+        {
+          "text": " ground.",
+          "start_s": 9.175531914893616,
+          "end_s": 9.73404255319149
+        }
+      ]
+    },
+    {
+      "text": "Used to slave over beats, days in the lab,",
+      "start_s": 9.893617021276595,
+      "end_s": 12.367021276595745,
+      "words": [
+        {
+          "text": "Used",
+          "start_s": 9.893617021276595,
+          "end_s": 10.053191489361701
+        },
+        {
+          "text": " to",
+          "start_s": 10.053191489361701,
+          "end_s": 10.292553191489361
+        },
+        {
+          "text": " slave",
+          "start_s": 10.292553191489361,
+          "end_s": 10.53191489361702
+        },
+        {
+          "text": " over",
+          "start_s": 10.53191489361702,
+          "end_s": 10.930851063829788
+        },
+        {
+          "text": " beats,",
+          "start_s": 10.930851063829788,
+          "end_s": 11.409574468085106
+        },
+        {
+          "text": " days",
+          "start_s": 11.48936170212766,
+          "end_s": 11.808510638297873
+        },
+        {
+          "text": " in",
+          "start_s": 11.808510638297873,
+          "end_s": 11.96808510638298
+        },
+        {
+          "text": " the",
+          "start_s": 11.96808510638298,
+          "end_s": 12.127659574468085
+        },
+        {
+          "text": " lab,",
+          "start_s": 12.127659574468085,
+          "end_s": 12.367021276595745
+        }
+      ]
+    },
+    {
+      "text": "Now I'm just typing prompts, ain't no time for the drab.",
+      "start_s": 12.367021276595745,
+      "end_s": 14.76063829787234,
+      "words": [
+        {
+          "text": "Now",
+          "start_s": 12.367021276595745,
+          "end_s": 12.52659574468085
+        },
+        {
+          "text": " I'",
+          "start_s": 12.52659574468085,
+          "end_s": 12.606382978723405
+        },
+        {
+          "text": "m",
+          "start_s": 12.686170212765958,
+          "end_s": 12.76595744680851
+        },
+        {
+          "text": " just",
+          "start_s": 12.845744680851064,
+          "end_s": 13.00531914893617
+        },
+        {
+          "text": " ty",
+          "start_s": 13.00531914893617,
+          "end_s": 13.164893617021276
+        },
+        {
+          "text": "ping",
+          "start_s": 13.164893617021276,
+          "end_s": 13.404255319148936
+        },
+        {
+          "text": " prom",
+          "start_s": 13.404255319148936,
+          "end_s": 13.48404255319149
+        },
+        {
+          "text": "pt",
+          "start_s": 13.48404255319149,
+          "end_s": 13.563829787234043
+        },
+        {
+          "text": "s,",
+          "start_s": 13.563829787234043,
+          "end_s": 13.643617021276595
+        },
+        {
+          "text": " ain'",
+          "start_s": 13.72340425531915,
+          "end_s": 13.803191489361701
+        },
+        {
+          "text": "t",
+          "start_s": 13.882978723404255,
+          "end_s": 13.962765957446809
+        },
+        {
+          "text": " no",
+          "start_s": 13.962765957446809,
+          "end_s": 14.122340425531915
+        },
+        {
+          "text": " time",
+          "start_s": 14.122340425531915,
+          "end_s": 14.28191489361702
+        },
+        {
+          "text": " for",
+          "start_s": 14.28191489361702,
+          "end_s": 14.441489361702128
+        },
+        {
+          "text": " the",
+          "start_s": 14.441489361702128,
+          "end_s": 14.601063829787234
+        },
+        {
+          "text": " dra",
+          "start_s": 14.601063829787234,
+          "end_s": 14.680851063829788
+        },
+        {
+          "text": "b.",
+          "start_s": 14.680851063829788,
+          "end_s": 14.76063829787234
+        }
+      ]
+    },
+    {
+      "text": "Got this idea brewing, a rhyme in my head,",
+      "start_s": 15,
+      "end_s": 17.393617021276597,
+      "words": [
+        {
+          "text": "Got",
+          "start_s": 15,
+          "end_s": 15.159574468085106
+        },
+        {
+          "text": " this",
+          "start_s": 15.159574468085106,
+          "end_s": 15.558510638297873
+        },
+        {
+          "text": " idea",
+          "start_s": 15.558510638297873,
+          "end_s": 15.877659574468085
+        },
+        {
+          "text": " bre",
+          "start_s": 15.877659574468085,
+          "end_s": 16.03723404255319
+        },
+        {
+          "text": "wing,",
+          "start_s": 16.03723404255319,
+          "end_s": 16.356382978723403
+        },
+        {
+          "text": " a",
+          "start_s": 16.356382978723403,
+          "end_s": 16.51595744680851
+        },
+        {
+          "text": " rhyme",
+          "start_s": 16.51595744680851,
+          "end_s": 16.835106382978722
+        },
+        {
+          "text": " in",
+          "start_s": 16.835106382978722,
+          "end_s": 16.99468085106383
+        },
+        {
+          "text": " my",
+          "start_s": 16.99468085106383,
+          "end_s": 17.154255319148938
+        },
+        {
+          "text": " head,",
+          "start_s": 17.154255319148938,
+          "end_s": 17.393617021276597
+        }
+      ]
+    },
+    {
+      "text": "But the budget was tight, nearly left it unsaid.",
+      "start_s": 17.393617021276597,
+      "end_s": 19.867021276595747,
+      "words": [
+        {
+          "text": "But",
+          "start_s": 17.393617021276597,
+          "end_s": 17.5531914893617
+        },
+        {
+          "text": " the",
+          "start_s": 17.5531914893617,
+          "end_s": 17.71276595744681
+        },
+        {
+          "text": " bud",
+          "start_s": 17.71276595744681,
+          "end_s": 17.872340425531917
+        },
+        {
+          "text": "get",
+          "start_s": 17.872340425531917,
+          "end_s": 18.03191489361702
+        },
+        {
+          "text": " was",
+          "start_s": 18.03191489361702,
+          "end_s": 18.27127659574468
+        },
+        {
+          "text": " tight,",
+          "start_s": 18.27127659574468,
+          "end_s": 18.670212765957448
+        },
+        {
+          "text": " near",
+          "start_s": 18.670212765957448,
+          "end_s": 18.829787234042552
+        },
+        {
+          "text": "ly",
+          "start_s": 18.829787234042552,
+          "end_s": 18.98936170212766
+        },
+        {
+          "text": " left",
+          "start_s": 18.98936170212766,
+          "end_s": 19.148936170212767
+        },
+        {
+          "text": " it",
+          "start_s": 19.148936170212767,
+          "end_s": 19.30851063829787
+        },
+        {
+          "text": " un",
+          "start_s": 19.30851063829787,
+          "end_s": 19.54787234042553
+        },
+        {
+          "text": "sa",
+          "start_s": 19.627659574468087,
+          "end_s": 19.70744680851064
+        },
+        {
+          "text": "id.",
+          "start_s": 19.70744680851064,
+          "end_s": 19.867021276595747
+        }
+      ]
+    },
+    {
+      "text": "Then I found the solution, a light in the dark,",
+      "start_s": 19.9468085106383,
+      "end_s": 22.5,
+      "words": [
+        {
+          "text": "Then",
+          "start_s": 19.9468085106383,
+          "end_s": 20.106382978723403
+        },
+        {
+          "text": " I",
+          "start_s": 20.106382978723403,
+          "end_s": 20.26595744680851
+        },
+        {
+          "text": " found",
+          "start_s": 20.345744680851062,
+          "end_s": 20.585106382978722
+        },
+        {
+          "text": " the",
+          "start_s": 20.585106382978722,
+          "end_s": 20.74468085106383
+        },
+        {
+          "text": " sol",
+          "start_s": 20.74468085106383,
+          "end_s": 21.06382978723404
+        },
+        {
+          "text": "ution,",
+          "start_s": 21.06382978723404,
+          "end_s": 21.382978723404257
+        },
+        {
+          "text": " a",
+          "start_s": 21.382978723404257,
+          "end_s": 21.54255319148936
+        },
+        {
+          "text": " light",
+          "start_s": 21.54255319148936,
+          "end_s": 21.78191489361702
+        },
+        {
+          "text": " in",
+          "start_s": 21.78191489361702,
+          "end_s": 21.94148936170213
+        },
+        {
+          "text": " the",
+          "start_s": 21.94148936170213,
+          "end_s": 22.101063829787233
+        },
+        {
+          "text": " dark,",
+          "start_s": 22.101063829787233,
+          "end_s": 22.5
+        }
+      ]
+    },
+    {
+      "text": "Gemini Flash, leaving its generative mark.",
+      "start_s": 22.73936170212766,
+      "end_s": 25.0531914893617,
+      "words": [
+        {
+          "text": "Gem",
+          "start_s": 22.73936170212766,
+          "end_s": 23.05851063829787
+        },
+        {
+          "text": "ini",
+          "start_s": 23.05851063829787,
+          "end_s": 23.29787234042553
+        },
+        {
+          "text": " Flash,",
+          "start_s": 23.29787234042553,
+          "end_s": 23.617021276595747
+        },
+        {
+          "text": " leaving",
+          "start_s": 23.617021276595747,
+          "end_s": 23.93617021276596
+        },
+        {
+          "text": " its",
+          "start_s": 23.93617021276596,
+          "end_s": 24.095744680851062
+        },
+        {
+          "text": " gen",
+          "start_s": 24.095744680851062,
+          "end_s": 24.335106382978722
+        },
+        {
+          "text": "er",
+          "start_s": 24.335106382978722,
+          "end_s": 24.49468085106383
+        },
+        {
+          "text": "ative",
+          "start_s": 24.49468085106383,
+          "end_s": 24.654255319148938
+        },
+        {
+          "text": " mark.",
+          "start_s": 24.654255319148938,
+          "end_s": 25.0531914893617
+        }
+      ]
+    },
+    {
+      "text": "Free as a bird, this track ain't costing me a cent,",
+      "start_s": 25.132978723404257,
+      "end_s": 27.52659574468085,
+      "words": [
+        {
+          "text": "Free",
+          "start_s": 25.132978723404257,
+          "end_s": 25.29255319148936
+        },
+        {
+          "text": " as",
+          "start_s": 25.29255319148936,
+          "end_s": 25.45212765957447
+        },
+        {
+          "text": " a",
+          "start_s": 25.45212765957447,
+          "end_s": 25.611702127659576
+        },
+        {
+          "text": " bird,",
+          "start_s": 25.611702127659576,
+          "end_s": 25.930851063829788
+        },
+        {
+          "text": " this",
+          "start_s": 25.930851063829788,
+          "end_s": 26.090425531914892
+        },
+        {
+          "text": " track",
+          "start_s": 26.090425531914892,
+          "end_s": 26.25
+        },
+        {
+          "text": " ain'",
+          "start_s": 26.25,
+          "end_s": 26.329787234042552
+        },
+        {
+          "text": "t",
+          "start_s": 26.409574468085108,
+          "end_s": 26.48936170212766
+        },
+        {
+          "text": " cost",
+          "start_s": 26.569148936170212,
+          "end_s": 26.72872340425532
+        },
+        {
+          "text": "ing",
+          "start_s": 26.72872340425532,
+          "end_s": 26.888297872340427
+        },
+        {
+          "text": " me",
+          "start_s": 26.888297872340427,
+          "end_s": 26.96808510638298
+        },
+        {
+          "text": " a",
+          "start_s": 26.96808510638298,
+          "end_s": 27.127659574468087
+        },
+        {
+          "text": " cent,",
+          "start_s": 27.127659574468087,
+          "end_s": 27.52659574468085
+        }
+      ]
+    },
+    {
+      "text": "Straight from the AI, my new lyrical bent.",
+      "start_s": 27.52659574468085,
+      "end_s": 30,
+      "words": [
+        {
+          "text": "Straight",
+          "start_s": 27.52659574468085,
+          "end_s": 27.76595744680851
+        },
+        {
+          "text": " from",
+          "start_s": 27.76595744680851,
+          "end_s": 27.925531914893618
+        },
+        {
+          "text": " the",
+          "start_s": 27.925531914893618,
+          "end_s": 28.164893617021278
+        },
+        {
+          "text": " A",
+          "start_s": 28.164893617021278,
+          "end_s": 28.324468085106382
+        },
+        {
+          "text": "I,",
+          "start_s": 28.404255319148938,
+          "end_s": 28.48404255319149
+        },
+        {
+          "text": " my",
+          "start_s": 28.8031914893617,
+          "end_s": 28.882978723404257
+        },
+        {
+          "text": " new",
+          "start_s": 28.882978723404257,
+          "end_s": 29.20212765957447
+        },
+        {
+          "text": " lyric",
+          "start_s": 29.20212765957447,
+          "end_s": 29.44148936170213
+        },
+        {
+          "text": "al",
+          "start_s": 29.44148936170213,
+          "end_s": 29.601063829787233
+        },
+        {
+          "text": " bent.",
+          "start_s": 29.601063829787233,
+          "end_s": 30
+        }
+      ]
+    },
+    {
+      "text": "Gemini Flash flow, yeah, you heard what I said,",
+      "start_s": 30.159574468085108,
+      "end_s": 32.3936170212766,
+      "words": [
+        {
+          "text": "Gem",
+          "start_s": 30.159574468085108,
+          "end_s": 30.319148936170212
+        },
+        {
+          "text": "ini",
+          "start_s": 30.319148936170212,
+          "end_s": 30.55851063829787
+        },
+        {
+          "text": " Flash",
+          "start_s": 30.638297872340427,
+          "end_s": 30.877659574468087
+        },
+        {
+          "text": " flow,",
+          "start_s": 30.877659574468087,
+          "end_s": 31.1968085106383
+        },
+        {
+          "text": " yeah,",
+          "start_s": 31.1968085106383,
+          "end_s": 31.356382978723406
+        },
+        {
+          "text": " you",
+          "start_s": 31.356382978723406,
+          "end_s": 31.595744680851062
+        },
+        {
+          "text": " hear",
+          "start_s": 31.595744680851062,
+          "end_s": 31.675531914893618
+        },
+        {
+          "text": "d",
+          "start_s": 31.675531914893618,
+          "end_s": 31.75531914893617
+        },
+        {
+          "text": " what",
+          "start_s": 31.75531914893617,
+          "end_s": 31.835106382978722
+        },
+        {
+          "text": " I",
+          "start_s": 31.835106382978722,
+          "end_s": 31.99468085106383
+        },
+        {
+          "text": " said,",
+          "start_s": 31.99468085106383,
+          "end_s": 32.3936170212766
+        }
+      ]
+    },
+    {
+      "text": "Making tracks for zero dough, filling ears instead.",
+      "start_s": 32.5531914893617,
+      "end_s": 34.547872340425535,
+      "words": [
+        {
+          "text": "Making",
+          "start_s": 32.5531914893617,
+          "end_s": 32.79255319148936
+        },
+        {
+          "text": " tracks",
+          "start_s": 32.79255319148936,
+          "end_s": 33.03191489361702
+        },
+        {
+          "text": " for",
+          "start_s": 33.03191489361702,
+          "end_s": 33.111702127659576
+        },
+        {
+          "text": " zero",
+          "start_s": 33.111702127659576,
+          "end_s": 33.430851063829785
+        },
+        {
+          "text": " dough,",
+          "start_s": 33.430851063829785,
+          "end_s": 33.75
+        },
+        {
+          "text": " fill",
+          "start_s": 33.75,
+          "end_s": 33.909574468085104
+        },
+        {
+          "text": "ing",
+          "start_s": 33.909574468085104,
+          "end_s": 34.069148936170215
+        },
+        {
+          "text": " ears",
+          "start_s": 34.069148936170215,
+          "end_s": 34.388297872340424
+        },
+        {
+          "text": " instead.",
+          "start_s": 34.388297872340424,
+          "end_s": 34.547872340425535
+        }
+      ]
+    },
+    {
+      "text": "Australian HipHop, from the land down under,",
+      "start_s": 34.547872340425535,
+      "end_s": 37.73936170212766,
+      "words": [
+        {
+          "text": "Aust",
+          "start_s": 34.547872340425535,
+          "end_s": 34.62765957446808
+        },
+        {
+          "text": "ral",
+          "start_s": 34.62765957446808,
+          "end_s": 34.70744680851064
+        },
+        {
+          "text": "ian",
+          "start_s": 34.70744680851064,
+          "end_s": 34.9468085106383
+        },
+        {
+          "text": " Hip",
+          "start_s": 35.66489361702128,
+          "end_s": 35.82446808510638
+        },
+        {
+          "text": "Hop,",
+          "start_s": 35.82446808510638,
+          "end_s": 36.06382978723404
+        },
+        {
+          "text": " from",
+          "start_s": 36.223404255319146,
+          "end_s": 36.3031914893617
+        },
+        {
+          "text": " the",
+          "start_s": 36.3031914893617,
+          "end_s": 36.62234042553192
+        },
+        {
+          "text": " land",
+          "start_s": 36.861702127659576,
+          "end_s": 37.02127659574468
+        },
+        {
+          "text": " down",
+          "start_s": 37.02127659574468,
+          "end_s": 37.340425531914896
+        },
+        {
+          "text": " under,",
+          "start_s": 37.340425531914896,
+          "end_s": 37.73936170212766
+        }
+      ]
+    },
+    {
+      "text": "AI-powered thunder, no creative blunder.",
+      "start_s": 37.73936170212766,
+      "end_s": 40.29255319148936,
+      "words": [
+        {
+          "text": "A",
+          "start_s": 37.73936170212766,
+          "end_s": 37.898936170212764
+        },
+        {
+          "text": "I",
+          "start_s": 37.898936170212764,
+          "end_s": 37.97872340425532
+        },
+        {
+          "text": "-power",
+          "start_s": 38.21808510638298,
+          "end_s": 38.45744680851064
+        },
+        {
+          "text": "ed",
+          "start_s": 38.45744680851064,
+          "end_s": 38.537234042553195
+        },
+        {
+          "text": " thunder,",
+          "start_s": 38.537234042553195,
+          "end_s": 39.015957446808514
+        },
+        {
+          "text": " no",
+          "start_s": 39.015957446808514,
+          "end_s": 39.33510638297872
+        },
+        {
+          "text": " cre",
+          "start_s": 39.33510638297872,
+          "end_s": 39.65425531914894
+        },
+        {
+          "text": "ative",
+          "start_s": 39.65425531914894,
+          "end_s": 39.81382978723404
+        },
+        {
+          "text": " bl",
+          "start_s": 39.81382978723404,
+          "end_s": 39.8936170212766
+        },
+        {
+          "text": "under.",
+          "start_s": 39.8936170212766,
+          "end_s": 40.29255319148936
+        }
+      ]
+    },
+    {
+      "text": "Just a few clicks, and the magic unfolds,",
+      "start_s": 40.37234042553192,
+      "end_s": 42.526595744680854,
+      "words": [
+        {
+          "text": "Just",
+          "start_s": 40.37234042553192,
+          "end_s": 40.611702127659576
+        },
+        {
+          "text": " a",
+          "start_s": 40.611702127659576,
+          "end_s": 40.77127659574468
+        },
+        {
+          "text": " few",
+          "start_s": 40.77127659574468,
+          "end_s": 41.01063829787234
+        },
+        {
+          "text": " cli",
+          "start_s": 41.01063829787234,
+          "end_s": 41.090425531914896
+        },
+        {
+          "text": "cks,",
+          "start_s": 41.090425531914896,
+          "end_s": 41.329787234042556
+        },
+        {
+          "text": " and",
+          "start_s": 41.329787234042556,
+          "end_s": 41.48936170212766
+        },
+        {
+          "text": " the",
+          "start_s": 41.48936170212766,
+          "end_s": 41.648936170212764
+        },
+        {
+          "text": " magic",
+          "start_s": 41.648936170212764,
+          "end_s": 42.047872340425535
+        },
+        {
+          "text": " unf",
+          "start_s": 42.047872340425535,
+          "end_s": 42.287234042553195
+        },
+        {
+          "text": "old",
+          "start_s": 42.287234042553195,
+          "end_s": 42.4468085106383
+        },
+        {
+          "text": "s,",
+          "start_s": 42.4468085106383,
+          "end_s": 42.526595744680854
+        }
+      ]
+    },
+    {
+      "text": "New stories told, as the rhythm controls.",
+      "start_s": 42.92553191489362,
+      "end_s": 45,
+      "words": [
+        {
+          "text": "New",
+          "start_s": 42.92553191489362,
+          "end_s": 43.16489361702128
+        },
+        {
+          "text": " stories",
+          "start_s": 43.16489361702128,
+          "end_s": 43.56382978723404
+        },
+        {
+          "text": " told,",
+          "start_s": 43.56382978723404,
+          "end_s": 43.88297872340426
+        },
+        {
+          "text": " as",
+          "start_s": 43.88297872340426,
+          "end_s": 44.04255319148936
+        },
+        {
+          "text": " the",
+          "start_s": 44.04255319148936,
+          "end_s": 44.202127659574465
+        },
+        {
+          "text": " rhythm",
+          "start_s": 44.202127659574465,
+          "end_s": 44.76063829787234
+        },
+        {
+          "text": " control",
+          "start_s": 44.76063829787234,
+          "end_s": 44.920212765957444
+        },
+        {
+          "text": "s.",
+          "start_s": 44.920212765957444,
+          "end_s": 45
+        }
+      ]
+    },
+    {
+      "text": "No more late nights, no more hunting for loops,",
+      "start_s": 50.18617021276596,
+      "end_s": 52.579787234042556,
+      "words": [
+        {
+          "text": "No",
+          "start_s": 50.18617021276596,
+          "end_s": 50.34574468085106
+        },
+        {
+          "text": " more",
+          "start_s": 50.34574468085106,
+          "end_s": 50.74468085106383
+        },
+        {
+          "text": " late",
+          "start_s": 50.82446808510638,
+          "end_s": 51.06382978723404
+        },
+        {
+          "text": " nights,",
+          "start_s": 51.06382978723404,
+          "end_s": 51.38297872340426
+        },
+        {
+          "text": " no",
+          "start_s": 51.38297872340426,
+          "end_s": 51.54255319148936
+        },
+        {
+          "text": " more",
+          "start_s": 51.54255319148936,
+          "end_s": 51.702127659574465
+        },
+        {
+          "text": " hun",
+          "start_s": 51.702127659574465,
+          "end_s": 51.861702127659576
+        },
+        {
+          "text": "ting",
+          "start_s": 51.861702127659576,
+          "end_s": 52.02127659574468
+        },
+        {
+          "text": " for",
+          "start_s": 52.02127659574468,
+          "end_s": 52.180851063829785
+        },
+        {
+          "text": " lo",
+          "start_s": 52.180851063829785,
+          "end_s": 52.340425531914896
+        },
+        {
+          "text": "ops,",
+          "start_s": 52.340425531914896,
+          "end_s": 52.579787234042556
+        }
+      ]
+    },
+    {
+      "text": "Just a prompt and a vision, busting out the scoops.",
+      "start_s": 52.659574468085104,
+      "end_s": 54.97340425531915,
+      "words": [
+        {
+          "text": "Just",
+          "start_s": 52.659574468085104,
+          "end_s": 52.819148936170215
+        },
+        {
+          "text": " a",
+          "start_s": 52.819148936170215,
+          "end_s": 52.97872340425532
+        },
+        {
+          "text": " prom",
+          "start_s": 52.97872340425532,
+          "end_s": 53.138297872340424
+        },
+        {
+          "text": "pt",
+          "start_s": 53.138297872340424,
+          "end_s": 53.297872340425535
+        },
+        {
+          "text": " and",
+          "start_s": 53.297872340425535,
+          "end_s": 53.45744680851064
+        },
+        {
+          "text": " a",
+          "start_s": 53.45744680851064,
+          "end_s": 53.61702127659574
+        },
+        {
+          "text": " vision,",
+          "start_s": 53.61702127659574,
+          "end_s": 53.93617021276596
+        },
+        {
+          "text": " bust",
+          "start_s": 53.93617021276596,
+          "end_s": 54.09574468085106
+        },
+        {
+          "text": "ing",
+          "start_s": 54.09574468085106,
+          "end_s": 54.33510638297872
+        },
+        {
+          "text": " out",
+          "start_s": 54.33510638297872,
+          "end_s": 54.49468085106383
+        },
+        {
+          "text": " the",
+          "start_s": 54.49468085106383,
+          "end_s": 54.73404255319149
+        },
+        {
+          "text": " sco",
+          "start_s": 54.73404255319149,
+          "end_s": 54.81382978723404
+        },
+        {
+          "text": "op",
+          "start_s": 54.81382978723404,
+          "end_s": 54.8936170212766
+        },
+        {
+          "text": "s.",
+          "start_s": 54.8936170212766,
+          "end_s": 54.97340425531915
+        }
+      ]
+    },
+    {
+      "text": "Told it \"Aussie vibe,\" \"boom bap,\" \"deep bass line,\"",
+      "start_s": 55.13297872340426,
+      "end_s": 57.765957446808514,
+      "words": [
+        {
+          "text": "Told",
+          "start_s": 55.13297872340426,
+          "end_s": 55.29255319148936
+        },
+        {
+          "text": " it",
+          "start_s": 55.29255319148936,
+          "end_s": 55.53191489361702
+        },
+        {
+          "text": " \"Aus",
+          "start_s": 55.53191489361702,
+          "end_s": 55.691489361702125
+        },
+        {
+          "text": "sie",
+          "start_s": 55.691489361702125,
+          "end_s": 55.851063829787236
+        },
+        {
+          "text": " vibe,\"",
+          "start_s": 55.851063829787236,
+          "end_s": 56.170212765957444
+        },
+        {
+          "text": " \"boom",
+          "start_s": 56.170212765957444,
+          "end_s": 56.409574468085104
+        },
+        {
+          "text": " ba",
+          "start_s": 56.409574468085104,
+          "end_s": 56.48936170212766
+        },
+        {
+          "text": "p,\"",
+          "start_s": 56.48936170212766,
+          "end_s": 56.569148936170215
+        },
+        {
+          "text": " \"deep",
+          "start_s": 56.72872340425532,
+          "end_s": 57.047872340425535
+        },
+        {
+          "text": " bass",
+          "start_s": 57.047872340425535,
+          "end_s": 57.36702127659574
+        },
+        {
+          "text": " line,\"",
+          "start_s": 57.36702127659574,
+          "end_s": 57.765957446808514
+        }
+      ]
+    },
+    {
+      "text": "It cooked up the rhythm, truly divine.",
+      "start_s": 57.84574468085106,
+      "end_s": 60.159574468085104,
+      "words": [
+        {
+          "text": "It",
+          "start_s": 57.84574468085106,
+          "end_s": 58.08510638297872
+        },
+        {
+          "text": " cook",
+          "start_s": 58.08510638297872,
+          "end_s": 58.24468085106383
+        },
+        {
+          "text": "ed",
+          "start_s": 58.24468085106383,
+          "end_s": 58.32446808510638
+        },
+        {
+          "text": " up",
+          "start_s": 58.32446808510638,
+          "end_s": 58.48404255319149
+        },
+        {
+          "text": " the",
+          "start_s": 58.48404255319149,
+          "end_s": 58.6436170212766
+        },
+        {
+          "text": " rhythm,",
+          "start_s": 58.6436170212766,
+          "end_s": 59.202127659574465
+        },
+        {
+          "text": " truly",
+          "start_s": 59.202127659574465,
+          "end_s": 59.76063829787234
+        },
+        {
+          "text": " divine.",
+          "start_s": 59.76063829787234,
+          "end_s": 60.159574468085104
+        }
+      ]
+    },
+    {
+      "text": "Female or male vocal? Nah, gave it a choice,",
+      "start_s": 60.159574468085104,
+      "end_s": 62.5531914893617,
+      "words": [
+        {
+          "text": "Fem",
+          "start_s": 60.159574468085104,
+          "end_s": 60.398936170212764
+        },
+        {
+          "text": "ale",
+          "start_s": 60.398936170212764,
+          "end_s": 60.638297872340424
+        },
+        {
+          "text": " or",
+          "start_s": 60.638297872340424,
+          "end_s": 60.797872340425535
+        },
+        {
+          "text": " ma",
+          "start_s": 60.797872340425535,
+          "end_s": 60.87765957446808
+        },
+        {
+          "text": "le",
+          "start_s": 60.87765957446808,
+          "end_s": 61.037234042553195
+        },
+        {
+          "text": " vo",
+          "start_s": 61.11702127659574,
+          "end_s": 61.276595744680854
+        },
+        {
+          "text": "cal?",
+          "start_s": 61.276595744680854,
+          "end_s": 61.515957446808514
+        },
+        {
+          "text": " Nah,",
+          "start_s": 61.515957446808514,
+          "end_s": 61.83510638297872
+        },
+        {
+          "text": " gave",
+          "start_s": 61.83510638297872,
+          "end_s": 61.91489361702128
+        },
+        {
+          "text": " it",
+          "start_s": 61.91489361702128,
+          "end_s": 62.07446808510638
+        },
+        {
+          "text": " a",
+          "start_s": 62.07446808510638,
+          "end_s": 62.23404255319149
+        },
+        {
+          "text": " choice,",
+          "start_s": 62.23404255319149,
+          "end_s": 62.5531914893617
+        }
+      ]
+    },
+    {
+      "text": "Said \"Male only, thanks,\" amplifying my voice.",
+      "start_s": 62.5531914893617,
+      "end_s": 65.18617021276596,
+      "words": [
+        {
+          "text": "Said",
+          "start_s": 62.5531914893617,
+          "end_s": 62.79255319148936
+        },
+        {
+          "text": " \"Ma",
+          "start_s": 62.79255319148936,
+          "end_s": 62.87234042553192
+        },
+        {
+          "text": "le",
+          "start_s": 62.87234042553192,
+          "end_s": 63.03191489361702
+        },
+        {
+          "text": " only,",
+          "start_s": 63.03191489361702,
+          "end_s": 63.351063829787236
+        },
+        {
+          "text": " thanks,\"",
+          "start_s": 63.351063829787236,
+          "end_s": 63.909574468085104
+        },
+        {
+          "text": " am",
+          "start_s": 63.909574468085104,
+          "end_s": 64.06914893617021
+        },
+        {
+          "text": "p",
+          "start_s": 64.06914893617021,
+          "end_s": 64.14893617021276
+        },
+        {
+          "text": "li",
+          "start_s": 64.14893617021276,
+          "end_s": 64.22872340425532
+        },
+        {
+          "text": "f",
+          "start_s": 64.22872340425532,
+          "end_s": 64.30851063829788
+        },
+        {
+          "text": "ying",
+          "start_s": 64.30851063829788,
+          "end_s": 64.62765957446808
+        },
+        {
+          "text": " my",
+          "start_s": 64.62765957446808,
+          "end_s": 64.7872340425532
+        },
+        {
+          "text": " voice.",
+          "start_s": 64.7872340425532,
+          "end_s": 65.18617021276596
+        }
+      ]
+    },
+    {
+      "text": "Wrote the words out, structured it clean,",
+      "start_s": 65.18617021276596,
+      "end_s": 67.97872340425532,
+      "words": [
+        {
+          "text": "Wrote",
+          "start_s": 65.18617021276596,
+          "end_s": 65.42553191489361
+        },
+        {
+          "text": " the",
+          "start_s": 65.42553191489361,
+          "end_s": 65.50531914893617
+        },
+        {
+          "text": " words",
+          "start_s": 65.50531914893617,
+          "end_s": 65.82446808510639
+        },
+        {
+          "text": " out,",
+          "start_s": 65.82446808510639,
+          "end_s": 66.1436170212766
+        },
+        {
+          "text": " str",
+          "start_s": 66.86170212765957,
+          "end_s": 66.94148936170212
+        },
+        {
+          "text": "u",
+          "start_s": 66.94148936170212,
+          "end_s": 67.02127659574468
+        },
+        {
+          "text": "ct",
+          "start_s": 67.02127659574468,
+          "end_s": 67.18085106382979
+        },
+        {
+          "text": "ured",
+          "start_s": 67.18085106382979,
+          "end_s": 67.34042553191489
+        },
+        {
+          "text": " it",
+          "start_s": 67.34042553191489,
+          "end_s": 67.57978723404256
+        },
+        {
+          "text": " clean,",
+          "start_s": 67.57978723404256,
+          "end_s": 67.97872340425532
+        }
+      ]
+    },
+    {
+      "text": "The AI stitched it up, a musical machine.",
+      "start_s": 67.97872340425532,
+      "end_s": 70.29255319148936,
+      "words": [
+        {
+          "text": "The",
+          "start_s": 67.97872340425532,
+          "end_s": 68.05851063829788
+        },
+        {
+          "text": " A",
+          "start_s": 68.05851063829788,
+          "end_s": 68.21808510638299
+        },
+        {
+          "text": "I",
+          "start_s": 68.21808510638299,
+          "end_s": 68.29787234042553
+        },
+        {
+          "text": " st",
+          "start_s": 68.37765957446808,
+          "end_s": 68.45744680851064
+        },
+        {
+          "text": "it",
+          "start_s": 68.45744680851064,
+          "end_s": 68.5372340425532
+        },
+        {
+          "text": "ched",
+          "start_s": 68.5372340425532,
+          "end_s": 68.69680851063829
+        },
+        {
+          "text": " it",
+          "start_s": 68.69680851063829,
+          "end_s": 68.8563829787234
+        },
+        {
+          "text": " up,",
+          "start_s": 68.8563829787234,
+          "end_s": 69.09574468085107
+        },
+        {
+          "text": " a",
+          "start_s": 69.17553191489361,
+          "end_s": 69.33510638297872
+        },
+        {
+          "text": " music",
+          "start_s": 69.33510638297872,
+          "end_s": 69.65425531914893
+        },
+        {
+          "text": "al",
+          "start_s": 69.65425531914893,
+          "end_s": 69.81382978723404
+        },
+        {
+          "text": " machine.",
+          "start_s": 69.97340425531915,
+          "end_s": 70.29255319148936
+        }
+      ]
+    },
+    {
+      "text": "Gemini Flash flow, yeah, you heard what I said,",
+      "start_s": 70.29255319148936,
+      "end_s": 72.76595744680851,
+      "words": [
+        {
+          "text": "Gem",
+          "start_s": 70.29255319148936,
+          "end_s": 70.61170212765957
+        },
+        {
+          "text": "ini",
+          "start_s": 70.61170212765957,
+          "end_s": 70.85106382978724
+        },
+        {
+          "text": " Flash",
+          "start_s": 70.93085106382979,
+          "end_s": 71.25
+        },
+        {
+          "text": " flow,",
+          "start_s": 71.25,
+          "end_s": 71.48936170212767
+        },
+        {
+          "text": " yeah,",
+          "start_s": 71.48936170212767,
+          "end_s": 71.72872340425532
+        },
+        {
+          "text": " you",
+          "start_s": 71.72872340425532,
+          "end_s": 71.88829787234043
+        },
+        {
+          "text": " heard",
+          "start_s": 71.88829787234043,
+          "end_s": 72.04787234042553
+        },
+        {
+          "text": " what",
+          "start_s": 72.04787234042553,
+          "end_s": 72.20744680851064
+        },
+        {
+          "text": " I",
+          "start_s": 72.20744680851064,
+          "end_s": 72.36702127659575
+        },
+        {
+          "text": " said,",
+          "start_s": 72.36702127659575,
+          "end_s": 72.76595744680851
+        }
+      ]
+    },
+    {
+      "text": "Making tracks for zero dough, filling ears instead.A",
+      "start_s": 72.76595744680851,
+      "end_s": 75.31914893617021,
+      "words": [
+        {
+          "text": "Making",
+          "start_s": 72.76595744680851,
+          "end_s": 73.08510638297872
+        },
+        {
+          "text": " tracks",
+          "start_s": 73.08510638297872,
+          "end_s": 73.32446808510639
+        },
+        {
+          "text": " for",
+          "start_s": 73.32446808510639,
+          "end_s": 73.48404255319149
+        },
+        {
+          "text": " zero",
+          "start_s": 73.48404255319149,
+          "end_s": 73.80319148936171
+        },
+        {
+          "text": " dough,",
+          "start_s": 73.80319148936171,
+          "end_s": 74.04255319148936
+        },
+        {
+          "text": " fill",
+          "start_s": 74.04255319148936,
+          "end_s": 74.20212765957447
+        },
+        {
+          "text": "ing",
+          "start_s": 74.20212765957447,
+          "end_s": 74.36170212765957
+        },
+        {
+          "text": " ears",
+          "start_s": 74.36170212765957,
+          "end_s": 74.76063829787235
+        },
+        {
+          "text": " instead.",
+          "start_s": 74.84042553191489,
+          "end_s": 75.15957446808511
+        },
+        {
+          "text": "A",
+          "start_s": 75.15957446808511,
+          "end_s": 75.31914893617021
+        }
+      ]
+    },
+    {
+      "text": "ustralian HipHop, from the land down under,",
+      "start_s": 75.31914893617021,
+      "end_s": 78.03191489361703,
+      "words": [
+        {
+          "text": "ust",
+          "start_s": 75.31914893617021,
+          "end_s": 75.39893617021276
+        },
+        {
+          "text": "ra",
+          "start_s": 75.39893617021276,
+          "end_s": 75.55851063829788
+        },
+        {
+          "text": "li",
+          "start_s": 75.55851063829788,
+          "end_s": 75.71808510638299
+        },
+        {
+          "text": "an",
+          "start_s": 75.71808510638299,
+          "end_s": 75.87765957446808
+        },
+        {
+          "text": " Hip",
+          "start_s": 75.95744680851064,
+          "end_s": 76.27659574468085
+        },
+        {
+          "text": "Hop,",
+          "start_s": 76.27659574468085,
+          "end_s": 76.51595744680851
+        },
+        {
+          "text": " from",
+          "start_s": 76.59574468085107,
+          "end_s": 76.75531914893617
+        },
+        {
+          "text": " the",
+          "start_s": 76.75531914893617,
+          "end_s": 76.91489361702128
+        },
+        {
+          "text": " land",
+          "start_s": 76.91489361702128,
+          "end_s": 77.23404255319149
+        },
+        {
+          "text": " down",
+          "start_s": 77.23404255319149,
+          "end_s": 77.55319148936171
+        },
+        {
+          "text": " under,",
+          "start_s": 77.55319148936171,
+          "end_s": 78.03191489361703
+        }
+      ]
+    },
+    {
+      "text": "AI-powered thunder, no creative blunder.",
+      "start_s": 78.03191489361703,
+      "end_s": 80.50531914893617,
+      "words": [
+        {
+          "text": "A",
+          "start_s": 78.03191489361703,
+          "end_s": 78.19148936170212
+        },
+        {
+          "text": "I",
+          "start_s": 78.19148936170212,
+          "end_s": 78.27127659574468
+        },
+        {
+          "text": "-power",
+          "start_s": 78.43085106382979,
+          "end_s": 78.67021276595744
+        },
+        {
+          "text": "ed",
+          "start_s": 78.67021276595744,
+          "end_s": 78.82978723404256
+        },
+        {
+          "text": " thunder,",
+          "start_s": 78.82978723404256,
+          "end_s": 79.30851063829788
+        },
+        {
+          "text": " no",
+          "start_s": 79.30851063829788,
+          "end_s": 79.54787234042553
+        },
+        {
+          "text": " cre",
+          "start_s": 79.54787234042553,
+          "end_s": 79.86702127659575
+        },
+        {
+          "text": "ative",
+          "start_s": 79.86702127659575,
+          "end_s": 80.02659574468085
+        },
+        {
+          "text": " bl",
+          "start_s": 80.02659574468085,
+          "end_s": 80.1063829787234
+        },
+        {
+          "text": "under.",
+          "start_s": 80.1063829787234,
+          "end_s": 80.50531914893617
+        }
+      ]
+    },
+    {
+      "text": "Just a few clicks, and the magic unfolds,",
+      "start_s": 80.66489361702128,
+      "end_s": 82.81914893617021,
+      "words": [
+        {
+          "text": "Just",
+          "start_s": 80.66489361702128,
+          "end_s": 80.82446808510639
+        },
+        {
+          "text": " a",
+          "start_s": 80.82446808510639,
+          "end_s": 80.98404255319149
+        },
+        {
+          "text": " few",
+          "start_s": 80.98404255319149,
+          "end_s": 81.30319148936171
+        },
+        {
+          "text": " cli",
+          "start_s": 81.30319148936171,
+          "end_s": 81.38297872340425
+        },
+        {
+          "text": "cks,",
+          "start_s": 81.38297872340425,
+          "end_s": 81.62234042553192
+        },
+        {
+          "text": " and",
+          "start_s": 81.62234042553192,
+          "end_s": 81.78191489361703
+        },
+        {
+          "text": " the",
+          "start_s": 81.78191489361703,
+          "end_s": 81.94148936170212
+        },
+        {
+          "text": " magic",
+          "start_s": 81.94148936170212,
+          "end_s": 82.34042553191489
+        },
+        {
+          "text": " unf",
+          "start_s": 82.34042553191489,
+          "end_s": 82.57978723404256
+        },
+        {
+          "text": "old",
+          "start_s": 82.57978723404256,
+          "end_s": 82.73936170212767
+        },
+        {
+          "text": "s,",
+          "start_s": 82.73936170212767,
+          "end_s": 82.81914893617021
+        }
+      ]
+    },
+    {
+      "text": "New stories told, as the rhythm controls.S",
+      "start_s": 83.13829787234043,
+      "end_s": 85.45212765957447,
+      "words": [
+        {
+          "text": "New",
+          "start_s": 83.13829787234043,
+          "end_s": 83.45744680851064
+        },
+        {
+          "text": " stories",
+          "start_s": 83.45744680851064,
+          "end_s": 83.8563829787234
+        },
+        {
+          "text": " told,",
+          "start_s": 83.8563829787234,
+          "end_s": 84.09574468085107
+        },
+        {
+          "text": " as",
+          "start_s": 84.09574468085107,
+          "end_s": 84.33510638297872
+        },
+        {
+          "text": " the",
+          "start_s": 84.33510638297872,
+          "end_s": 84.41489361702128
+        },
+        {
+          "text": " rhythm",
+          "start_s": 84.41489361702128,
+          "end_s": 84.97340425531915
+        },
+        {
+          "text": " control",
+          "start_s": 84.97340425531915,
+          "end_s": 85.05319148936171
+        },
+        {
+          "text": "s.",
+          "start_s": 85.05319148936171,
+          "end_s": 85.13297872340425
+        },
+        {
+          "text": "S",
+          "start_s": 85.13297872340425,
+          "end_s": 85.45212765957447
+        }
+      ]
+    },
+    {
+      "text": "ome call it cheating, some call it the future's call,",
+      "start_s": 90.87765957446808,
+      "end_s": 92.87234042553192,
+      "words": [
+        {
+          "text": "ome",
+          "start_s": 90.87765957446808,
+          "end_s": 91.0372340425532
+        },
+        {
+          "text": " call",
+          "start_s": 91.0372340425532,
+          "end_s": 91.11702127659575
+        },
+        {
+          "text": " it",
+          "start_s": 91.11702127659575,
+          "end_s": 91.27659574468085
+        },
+        {
+          "text": " che",
+          "start_s": 91.27659574468085,
+          "end_s": 91.43617021276596
+        },
+        {
+          "text": "ating,",
+          "start_s": 91.43617021276596,
+          "end_s": 91.67553191489361
+        },
+        {
+          "text": " some",
+          "start_s": 91.67553191489361,
+          "end_s": 91.83510638297872
+        },
+        {
+          "text": " call",
+          "start_s": 91.83510638297872,
+          "end_s": 91.91489361702128
+        },
+        {
+          "text": " it",
+          "start_s": 91.91489361702128,
+          "end_s": 92.15425531914893
+        },
+        {
+          "text": " the",
+          "start_s": 92.15425531914893,
+          "end_s": 92.31382978723404
+        },
+        {
+          "text": " future'",
+          "start_s": 92.31382978723404,
+          "end_s": 92.55319148936171
+        },
+        {
+          "text": "s",
+          "start_s": 92.63297872340425,
+          "end_s": 92.7127659574468
+        },
+        {
+          "text": " c",
+          "start_s": 92.7127659574468,
+          "end_s": 92.79255319148936
+        },
+        {
+          "text": "all,",
+          "start_s": 92.79255319148936,
+          "end_s": 92.87234042553192
+        }
+      ]
+    },
+    {
+      "text": "I just call it smart, standing ten feet tall.",
+      "start_s": 92.87234042553192,
+      "end_s": 95.18617021276596,
+      "words": [
+        {
+          "text": "I",
+          "start_s": 92.87234042553192,
+          "end_s": 93.03191489361703
+        },
+        {
+          "text": " ju",
+          "start_s": 93.03191489361703,
+          "end_s": 93.11170212765957
+        },
+        {
+          "text": "s",
+          "start_s": 93.11170212765957,
+          "end_s": 93.19148936170212
+        },
+        {
+          "text": "t",
+          "start_s": 93.19148936170212,
+          "end_s": 93.27127659574468
+        },
+        {
+          "text": " c",
+          "start_s": 93.27127659574468,
+          "end_s": 93.35106382978724
+        },
+        {
+          "text": "a",
+          "start_s": 93.35106382978724,
+          "end_s": 93.43085106382979
+        },
+        {
+          "text": "ll",
+          "start_s": 93.43085106382979,
+          "end_s": 93.51063829787235
+        },
+        {
+          "text": " i",
+          "start_s": 93.51063829787235,
+          "end_s": 93.59042553191489
+        },
+        {
+          "text": "t",
+          "start_s": 93.59042553191489,
+          "end_s": 93.67021276595744
+        },
+        {
+          "text": " s",
+          "start_s": 93.67021276595744,
+          "end_s": 93.75
+        },
+        {
+          "text": "m",
+          "start_s": 93.75,
+          "end_s": 93.82978723404256
+        },
+        {
+          "text": "a",
+          "start_s": 93.82978723404256,
+          "end_s": 93.90957446808511
+        },
+        {
+          "text": "r",
+          "start_s": 93.90957446808511,
+          "end_s": 93.98936170212767
+        },
+        {
+          "text": "t,",
+          "start_s": 93.98936170212767,
+          "end_s": 94.06914893617021
+        },
+        {
+          "text": " s",
+          "start_s": 94.06914893617021,
+          "end_s": 94.14893617021276
+        },
+        {
+          "text": "t",
+          "start_s": 94.14893617021276,
+          "end_s": 94.22872340425532
+        },
+        {
+          "text": "and",
+          "start_s": 94.22872340425532,
+          "end_s": 94.30851063829788
+        },
+        {
+          "text": "ing",
+          "start_s": 94.30851063829788,
+          "end_s": 94.38829787234043
+        },
+        {
+          "text": " t",
+          "start_s": 94.38829787234043,
+          "end_s": 94.54787234042553
+        },
+        {
+          "text": "en",
+          "start_s": 94.54787234042553,
+          "end_s": 94.62765957446808
+        },
+        {
+          "text": " f",
+          "start_s": 94.62765957446808,
+          "end_s": 94.70744680851064
+        },
+        {
+          "text": "e",
+          "start_s": 94.70744680851064,
+          "end_s": 94.7872340425532
+        },
+        {
+          "text": "e",
+          "start_s": 94.7872340425532,
+          "end_s": 94.86702127659575
+        },
+        {
+          "text": "t",
+          "start_s": 94.86702127659575,
+          "end_s": 94.9468085106383
+        },
+        {
+          "text": " t",
+          "start_s": 94.9468085106383,
+          "end_s": 95.02659574468085
+        },
+        {
+          "text": "a",
+          "start_s": 95.02659574468085,
+          "end_s": 95.1063829787234
+        },
+        {
+          "text": "ll.",
+          "start_s": 95.1063829787234,
+          "end_s": 95.18617021276596
+        }
+      ]
+    },
+    {
+      "text": "The tech is evolving, pushing boundaries far,",
+      "start_s": 95.18617021276596,
+      "end_s": 97.97872340425532,
+      "words": [
+        {
+          "text": "The",
+          "start_s": 95.18617021276596,
+          "end_s": 95.26595744680851
+        },
+        {
+          "text": " t",
+          "start_s": 95.26595744680851,
+          "end_s": 95.34574468085107
+        },
+        {
+          "text": "e",
+          "start_s": 95.34574468085107,
+          "end_s": 95.42553191489361
+        },
+        {
+          "text": "c",
+          "start_s": 95.42553191489361,
+          "end_s": 95.50531914893617
+        },
+        {
+          "text": "h",
+          "start_s": 95.50531914893617,
+          "end_s": 95.58510638297872
+        },
+        {
+          "text": " i",
+          "start_s": 95.58510638297872,
+          "end_s": 95.66489361702128
+        },
+        {
+          "text": "s",
+          "start_s": 95.66489361702128,
+          "end_s": 95.74468085106383
+        },
+        {
+          "text": " e",
+          "start_s": 95.74468085106383,
+          "end_s": 95.82446808510639
+        },
+        {
+          "text": "vol",
+          "start_s": 95.82446808510639,
+          "end_s": 95.90425531914893
+        },
+        {
+          "text": "v",
+          "start_s": 95.90425531914893,
+          "end_s": 95.98404255319149
+        },
+        {
+          "text": "ing,",
+          "start_s": 95.98404255319149,
+          "end_s": 96.06382978723404
+        },
+        {
+          "text": " p",
+          "start_s": 96.06382978723404,
+          "end_s": 96.1436170212766
+        },
+        {
+          "text": "us",
+          "start_s": 96.1436170212766,
+          "end_s": 96.22340425531915
+        },
+        {
+          "text": "h",
+          "start_s": 96.22340425531915,
+          "end_s": 96.30319148936171
+        },
+        {
+          "text": "ing",
+          "start_s": 96.94148936170212,
+          "end_s": 97.18085106382979
+        },
+        {
+          "text": " bound",
+          "start_s": 97.18085106382979,
+          "end_s": 97.34042553191489
+        },
+        {
+          "text": "ar",
+          "start_s": 97.34042553191489,
+          "end_s": 97.5
+        },
+        {
+          "text": "ie",
+          "start_s": 97.5,
+          "end_s": 97.65957446808511
+        },
+        {
+          "text": "s",
+          "start_s": 97.65957446808511,
+          "end_s": 97.73936170212767
+        },
+        {
+          "text": " far,",
+          "start_s": 97.73936170212767,
+          "end_s": 97.97872340425532
+        }
+      ]
+    },
+    {
+      "text": "From a text box to a track, a brand new shining star.",
+      "start_s": 97.97872340425532,
+      "end_s": 100.53191489361703,
+      "words": [
+        {
+          "text": "From",
+          "start_s": 97.97872340425532,
+          "end_s": 98.13829787234043
+        },
+        {
+          "text": " a",
+          "start_s": 98.13829787234043,
+          "end_s": 98.29787234042553
+        },
+        {
+          "text": " text",
+          "start_s": 98.29787234042553,
+          "end_s": 98.61702127659575
+        },
+        {
+          "text": " box",
+          "start_s": 98.61702127659575,
+          "end_s": 98.93617021276596
+        },
+        {
+          "text": " to",
+          "start_s": 98.93617021276596,
+          "end_s": 99.09574468085107
+        },
+        {
+          "text": " a",
+          "start_s": 99.09574468085107,
+          "end_s": 99.25531914893617
+        },
+        {
+          "text": " track,",
+          "start_s": 99.25531914893617,
+          "end_s": 99.41489361702128
+        },
+        {
+          "text": " a",
+          "start_s": 99.41489361702128,
+          "end_s": 99.57446808510639
+        },
+        {
+          "text": " brand",
+          "start_s": 99.57446808510639,
+          "end_s": 99.73404255319149
+        },
+        {
+          "text": " new",
+          "start_s": 99.73404255319149,
+          "end_s": 99.8936170212766
+        },
+        {
+          "text": " shining",
+          "start_s": 99.8936170212766,
+          "end_s": 100.2127659574468
+        },
+        {
+          "text": " star.",
+          "start_s": 100.2127659574468,
+          "end_s": 100.53191489361703
+        }
+      ]
+    },
+    {
+      "text": "So when you hear this groove, so fresh and so clean,",
+      "start_s": 100.53191489361703,
+      "end_s": 103.24468085106383,
+      "words": [
+        {
+          "text": "So",
+          "start_s": 100.53191489361703,
+          "end_s": 100.69148936170212
+        },
+        {
+          "text": " when",
+          "start_s": 100.69148936170212,
+          "end_s": 100.85106382978724
+        },
+        {
+          "text": " you",
+          "start_s": 100.85106382978724,
+          "end_s": 101.09042553191489
+        },
+        {
+          "text": " hear",
+          "start_s": 101.09042553191489,
+          "end_s": 101.32978723404256
+        },
+        {
+          "text": " this",
+          "start_s": 101.32978723404256,
+          "end_s": 101.56914893617021
+        },
+        {
+          "text": " groove,",
+          "start_s": 101.56914893617021,
+          "end_s": 101.96808510638299
+        },
+        {
+          "text": " so",
+          "start_s": 101.96808510638299,
+          "end_s": 102.12765957446808
+        },
+        {
+          "text": " fresh",
+          "start_s": 102.12765957446808,
+          "end_s": 102.36702127659575
+        },
+        {
+          "text": " and",
+          "start_s": 102.36702127659575,
+          "end_s": 102.6063829787234
+        },
+        {
+          "text": " so",
+          "start_s": 102.6063829787234,
+          "end_s": 102.76595744680851
+        },
+        {
+          "text": " clean,",
+          "start_s": 102.76595744680851,
+          "end_s": 103.24468085106383
+        }
+      ]
+    },
+    {
+      "text": "Remember the engine, the generative scene.",
+      "start_s": 103.32446808510639,
+      "end_s": 105.55851063829788,
+      "words": [
+        {
+          "text": "Remember",
+          "start_s": 103.32446808510639,
+          "end_s": 103.72340425531915
+        },
+        {
+          "text": " the",
+          "start_s": 103.72340425531915,
+          "end_s": 103.88297872340425
+        },
+        {
+          "text": " engine,",
+          "start_s": 103.88297872340425,
+          "end_s": 104.44148936170212
+        },
+        {
+          "text": " the",
+          "start_s": 104.44148936170212,
+          "end_s": 104.60106382978724
+        },
+        {
+          "text": " gener",
+          "start_s": 104.60106382978724,
+          "end_s": 104.92021276595744
+        },
+        {
+          "text": "at",
+          "start_s": 104.92021276595744,
+          "end_s": 105.07978723404256
+        },
+        {
+          "text": "ive",
+          "start_s": 105.07978723404256,
+          "end_s": 105.23936170212767
+        },
+        {
+          "text": " sc",
+          "start_s": 105.23936170212767,
+          "end_s": 105.31914893617021
+        },
+        {
+          "text": "ene.",
+          "start_s": 105.31914893617021,
+          "end_s": 105.55851063829788
+        }
+      ]
+    },
+    {
+      "text": "Gemini Flash flow, yeah, you heard what I said,",
+      "start_s": 105.63829787234043,
+      "end_s": 108.03191489361703,
+      "words": [
+        {
+          "text": "Gem",
+          "start_s": 105.63829787234043,
+          "end_s": 105.87765957446808
+        },
+        {
+          "text": "ini",
+          "start_s": 105.87765957446808,
+          "end_s": 106.11702127659575
+        },
+        {
+          "text": " Flash",
+          "start_s": 106.1968085106383,
+          "end_s": 106.51595744680851
+        },
+        {
+          "text": " flow,",
+          "start_s": 106.51595744680851,
+          "end_s": 106.75531914893617
+        },
+        {
+          "text": " yeah,",
+          "start_s": 106.75531914893617,
+          "end_s": 106.91489361702128
+        },
+        {
+          "text": " you",
+          "start_s": 106.91489361702128,
+          "end_s": 107.15425531914893
+        },
+        {
+          "text": " heard",
+          "start_s": 107.15425531914893,
+          "end_s": 107.31382978723404
+        },
+        {
+          "text": " what",
+          "start_s": 107.31382978723404,
+          "end_s": 107.47340425531915
+        },
+        {
+          "text": " I",
+          "start_s": 107.47340425531915,
+          "end_s": 107.63297872340425
+        },
+        {
+          "text": " said,",
+          "start_s": 107.63297872340425,
+          "end_s": 108.03191489361703
+        }
+      ]
+    },
+    {
+      "text": "Making tracks for zero dough, filling ears instead.A",
+      "start_s": 108.03191489361703,
+      "end_s": 110.50531914893617,
+      "words": [
+        {
+          "text": "Making",
+          "start_s": 108.03191489361703,
+          "end_s": 108.27127659574468
+        },
+        {
+          "text": " tracks",
+          "start_s": 108.27127659574468,
+          "end_s": 108.51063829787235
+        },
+        {
+          "text": " for",
+          "start_s": 108.51063829787235,
+          "end_s": 108.67021276595744
+        },
+        {
+          "text": " zero",
+          "start_s": 108.67021276595744,
+          "end_s": 108.98936170212767
+        },
+        {
+          "text": " dough,",
+          "start_s": 108.98936170212767,
+          "end_s": 109.30851063829788
+        },
+        {
+          "text": " fill",
+          "start_s": 109.30851063829788,
+          "end_s": 109.46808510638299
+        },
+        {
+          "text": "ing",
+          "start_s": 109.46808510638299,
+          "end_s": 109.62765957446808
+        },
+        {
+          "text": " ears",
+          "start_s": 109.62765957446808,
+          "end_s": 110.02659574468085
+        },
+        {
+          "text": " instead.",
+          "start_s": 110.1063829787234,
+          "end_s": 110.34574468085107
+        },
+        {
+          "text": "A",
+          "start_s": 110.34574468085107,
+          "end_s": 110.50531914893617
+        }
+      ]
+    },
+    {
+      "text": "ustralian HipHop, from the land down under,",
+      "start_s": 110.50531914893617,
+      "end_s": 113.21808510638299,
+      "words": [
+        {
+          "text": "ust",
+          "start_s": 110.50531914893617,
+          "end_s": 110.58510638297872
+        },
+        {
+          "text": "ra",
+          "start_s": 110.58510638297872,
+          "end_s": 110.74468085106383
+        },
+        {
+          "text": "li",
+          "start_s": 110.74468085106383,
+          "end_s": 110.90425531914893
+        },
+        {
+          "text": "an",
+          "start_s": 110.90425531914893,
+          "end_s": 111.06382978723404
+        },
+        {
+          "text": " Hip",
+          "start_s": 111.22340425531915,
+          "end_s": 111.4627659574468
+        },
+        {
+          "text": "Hop,",
+          "start_s": 111.4627659574468,
+          "end_s": 111.70212765957447
+        },
+        {
+          "text": " from",
+          "start_s": 111.78191489361703,
+          "end_s": 111.94148936170212
+        },
+        {
+          "text": " the",
+          "start_s": 111.94148936170212,
+          "end_s": 112.18085106382979
+        },
+        {
+          "text": " land",
+          "start_s": 112.18085106382979,
+          "end_s": 112.42021276595744
+        },
+        {
+          "text": " down",
+          "start_s": 112.42021276595744,
+          "end_s": 112.73936170212767
+        },
+        {
+          "text": " under,",
+          "start_s": 112.73936170212767,
+          "end_s": 113.21808510638299
+        }
+      ]
+    },
+    {
+      "text": "AI-powered thunder, no creative blunder.",
+      "start_s": 113.21808510638299,
+      "end_s": 115.77127659574468,
+      "words": [
+        {
+          "text": "A",
+          "start_s": 113.21808510638299,
+          "end_s": 113.37765957446808
+        },
+        {
+          "text": "I",
+          "start_s": 113.37765957446808,
+          "end_s": 113.45744680851064
+        },
+        {
+          "text": "-power",
+          "start_s": 113.6968085106383,
+          "end_s": 113.93617021276596
+        },
+        {
+          "text": "ed",
+          "start_s": 113.93617021276596,
+          "end_s": 114.01595744680851
+        },
+        {
+          "text": " thunder,",
+          "start_s": 114.01595744680851,
+          "end_s": 114.49468085106383
+        },
+        {
+          "text": " no",
+          "start_s": 114.49468085106383,
+          "end_s": 114.81382978723404
+        },
+        {
+          "text": " cre",
+          "start_s": 114.81382978723404,
+          "end_s": 115.13297872340425
+        },
+        {
+          "text": "ative",
+          "start_s": 115.13297872340425,
+          "end_s": 115.29255319148936
+        },
+        {
+          "text": " bl",
+          "start_s": 115.29255319148936,
+          "end_s": 115.37234042553192
+        },
+        {
+          "text": "under.",
+          "start_s": 115.37234042553192,
+          "end_s": 115.77127659574468
+        }
+      ]
+    },
+    {
+      "text": "Just a few clicks, and the magic unfolds,",
+      "start_s": 115.85106382978724,
+      "end_s": 118.00531914893617,
+      "words": [
+        {
+          "text": "Just",
+          "start_s": 115.85106382978724,
+          "end_s": 116.09042553191489
+        },
+        {
+          "text": " a",
+          "start_s": 116.09042553191489,
+          "end_s": 116.25
+        },
+        {
+          "text": " few",
+          "start_s": 116.25,
+          "end_s": 116.48936170212767
+        },
+        {
+          "text": " cli",
+          "start_s": 116.48936170212767,
+          "end_s": 116.56914893617021
+        },
+        {
+          "text": "cks,",
+          "start_s": 116.56914893617021,
+          "end_s": 116.80851063829788
+        },
+        {
+          "text": " and",
+          "start_s": 116.80851063829788,
+          "end_s": 116.96808510638299
+        },
+        {
+          "text": " the",
+          "start_s": 116.96808510638299,
+          "end_s": 117.12765957446808
+        },
+        {
+          "text": " magic",
+          "start_s": 117.12765957446808,
+          "end_s": 117.52659574468085
+        },
+        {
+          "text": " unf",
+          "start_s": 117.52659574468085,
+          "end_s": 117.76595744680851
+        },
+        {
+          "text": "old",
+          "start_s": 117.76595744680851,
+          "end_s": 117.92553191489363
+        },
+        {
+          "text": "s,",
+          "start_s": 117.92553191489363,
+          "end_s": 118.00531914893617
+        }
+      ]
+    },
+    {
+      "text": "New stories told, as the rhythm controls.",
+      "start_s": 118.40425531914893,
+      "end_s": 120.39893617021276,
+      "words": [
+        {
+          "text": "New",
+          "start_s": 118.40425531914893,
+          "end_s": 118.6436170212766
+        },
+        {
+          "text": " stories",
+          "start_s": 118.6436170212766,
+          "end_s": 119.04255319148936
+        },
+        {
+          "text": " told,",
+          "start_s": 119.04255319148936,
+          "end_s": 119.36170212765957
+        },
+        {
+          "text": " as",
+          "start_s": 119.36170212765957,
+          "end_s": 119.52127659574468
+        },
+        {
+          "text": " the",
+          "start_s": 119.52127659574468,
+          "end_s": 119.68085106382979
+        },
+        {
+          "text": " rhythm",
+          "start_s": 119.68085106382979,
+          "end_s": 120.23936170212767
+        },
+        {
+          "text": " control",
+          "start_s": 120.23936170212767,
+          "end_s": 120.31914893617021
+        },
+        {
+          "text": "s.",
+          "start_s": 120.31914893617021,
+          "end_s": 120.39893617021276
+        }
+      ]
+    },
+    {
+      "text": "Yeah... for free, mate.",
+      "start_s": 120.71808510638299,
+      "end_s": 125.26595744680851,
+      "words": [
+        {
+          "text": "Yeah...",
+          "start_s": 120.71808510638299,
+          "end_s": 121.27659574468085
+        },
+        {
+          "text": " for",
+          "start_s": 123.43085106382979,
+          "end_s": 123.98936170212767
+        },
+        {
+          "text": " free,",
+          "start_s": 124.54787234042553,
+          "end_s": 124.7872340425532
+        },
+        {
+          "text": " mate.",
+          "start_s": 124.7872340425532,
+          "end_s": 125.26595744680851
+        }
+      ]
+    },
+    {
+      "text": "Gemini Flash...",
+      "start_s": 125.66489361702128,
+      "end_s": 126.54255319148936,
+      "words": [
+        {
+          "text": "Gem",
+          "start_s": 125.66489361702128,
+          "end_s": 125.90425531914893
+        },
+        {
+          "text": "ini",
+          "start_s": 125.90425531914893,
+          "end_s": 126.06382978723404
+        },
+        {
+          "text": " Flash...",
+          "start_s": 126.06382978723404,
+          "end_s": 126.54255319148936
+        }
+      ]
+    },
+    {
+      "text": "Suno, you done good.",
+      "start_s": 129.5744680851064,
+      "end_s": 130.7712765957447,
+      "words": [
+        {
+          "text": "Su",
+          "start_s": 129.5744680851064,
+          "end_s": 129.7340425531915
+        },
+        {
+          "text": "no,",
+          "start_s": 129.7340425531915,
+          "end_s": 129.89361702127658
+        },
+        {
+          "text": " you",
+          "start_s": 129.89361702127658,
+          "end_s": 130.13297872340425
+        },
+        {
+          "text": " done",
+          "start_s": 130.13297872340425,
+          "end_s": 130.37234042553192
+        },
+        {
+          "text": " good.",
+          "start_s": 130.37234042553192,
+          "end_s": 130.7712765957447
+        }
+      ]
+    },
+    {
+      "text": "Peace out.",
+      "start_s": 135.07978723404256,
+      "end_s": 135.95744680851064,
+      "words": [
+        {
+          "text": "Peace",
+          "start_s": 135.07978723404256,
+          "end_s": 135.39893617021278
+        },
+        {
+          "text": " out.",
+          "start_s": 135.39893617021278,
+          "end_s": 135.95744680851064
+        }
+      ]
+    }
+  ]
+}
